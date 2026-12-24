@@ -1,0 +1,872 @@
+{
+  "target": "1.0.2.1",
+  "counts": {
+    "ranges": 53,
+    "TacoBell-Night.spans": 11,
+    "TacoBell-Sign.spans": 28,
+    "TacoBell-DriveThru.spans": 61,
+    "purpleLights": 45,
+    "TacoBell-Booths.spans": 1027,
+    "verifiedSignModels": 10,
+    "verifiedBoothModels": 4,
+    "combinedManifestMatches": 53
+  },
+  "stageCounts": {
+    "taco-exterior-v1.delta": 14,
+    "taco-interior-v1.delta": 5,
+    "taco-uniform-v1.delta": 3,
+    "taco-fountain-v1.delta": 1,
+    "lights.delta": 4,
+    "data.rpf.delta": 2,
+    "Taco Bell Window Type": 6,
+    "Taco Bell Road Sign": 1,
+    "Taco Bell Marquees": 4,
+    "TacoBell-Sign": 9,
+    "TacoBell-DriveThru": 15,
+    "TacoBell-Night": 8,
+    "TacoBell-Booths": 6,
+    "TacoBell-BackPrint": 1
+  },
+  "distinctResources": 30,
+  "totalBytes": 16262960,
+  "ranges": [
+    {
+      "archive": "data.rpf",
+      "offset": 450957648,
+      "length": 8313,
+      "originalHash": "652dcf61b7ae8cf66c3c7ea4e03078f47921d7fd698217e79c3042b920e1f3e7",
+      "stages": [
+        "data.rpf.delta"
+      ],
+      "installedHash": "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+      "resource": "data.rpf@1ae00000",
+      "stream": 12,
+      "decodedSize": 65536,
+      "exportName": null,
+      "kind": "pso",
+      "description": "Staff ink page"
+    },
+    {
+      "archive": "data.rpf",
+      "offset": 451068224,
+      "length": 7169,
+      "originalHash": "88c7c35a161d54a438b8efb124c9ea09f1e829d0e48a2a2da7e8c9159e5702e6",
+      "stages": [
+        "data.rpf.delta",
+        "TacoBell-BackPrint"
+      ],
+      "installedHash": "58f797709b38505db36c97f1bbf0d3e14a73fbec4b65c7f5c80c3c6f7156c3a4",
+      "resource": "data.rpf@1ae00000",
+      "stream": 28,
+      "decodedSize": 65536,
+      "exportName": null,
+      "kind": "pso",
+      "description": "Staff ink page including back print"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 4303839248,
+      "length": 9589,
+      "originalHash": "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+      "stages": [
+        "taco-interior-v1.delta"
+      ],
+      "installedHash": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "resource": "levels.rpf@100876010",
+      "stream": 0,
+      "decodedSize": 65536,
+      "exportName": "int_ffd_5b_branding",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 4303853616,
+      "length": 197808,
+      "originalHash": "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+      "stages": [
+        "taco-interior-v1.delta"
+      ],
+      "installedHash": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "resource": "levels.rpf@100876010",
+      "stream": 2,
+      "decodedSize": 524288,
+      "exportName": "int_ffd_5b_branding",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 4304051424,
+      "length": 14466,
+      "originalHash": "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+      "stages": [
+        "taco-interior-v1.delta"
+      ],
+      "installedHash": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "resource": "levels.rpf@100876010",
+      "stream": 3,
+      "decodedSize": 37328,
+      "exportName": "int_ffd_5b_branding",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 4304537424,
+      "length": 14032,
+      "originalHash": "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+      "stages": [
+        "taco-interior-v1.delta"
+      ],
+      "installedHash": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "resource": "levels.rpf@1008eb010",
+      "stream": 2,
+      "decodedSize": 32096,
+      "exportName": "int_ffd_5b_details",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 4304578688,
+      "length": 6422,
+      "originalHash": "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+      "stages": [
+        "taco-interior-v1.delta"
+      ],
+      "installedHash": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "resource": "levels.rpf@100924010",
+      "stream": 2,
+      "decodedSize": 13296,
+      "exportName": "int_ffd_5b_shell",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19223359504,
+      "length": 67567,
+      "originalHash": "83c2708892d9adfacc804c6a080e8be104abfedeefd059809f4ae574f65f5a02",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "730e7eba0babf3a7675b884720f9e729fb8432ad58a87642109ec5c9cc77e114",
+      "resource": "levels.rpf@479cd3010",
+      "stream": 0,
+      "decodedSize": 458752,
+      "exportName": "fh_shl_05_fastfood",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19223432992,
+      "length": 764422,
+      "originalHash": "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "Taco Bell Window Type",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "dfaa865a0f684d64ec75fada4c9af6bd1e2a9951859397c6fa97396279b75855",
+      "resource": "levels.rpf@479cd3010",
+      "stream": 2,
+      "decodedSize": 2031616,
+      "exportName": "fh_shl_05_fastfood",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19224197424,
+      "length": 18771,
+      "originalHash": "10d965f457a6a8c71c4a39fbc2dee82631ab4405158333cc0a910b077e4c6378",
+      "stages": [
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "f200e6deaae3b84de525c573d8fd0e9bf075e9e3b0cbe41cba59d1038e116b4f",
+      "resource": "levels.rpf@479cd3010",
+      "stream": 3,
+      "decodedSize": 43616,
+      "exportName": "fh_shl_05_fastfood",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19238536656,
+      "length": 22457,
+      "originalHash": "da115160f2facf56cf23af82413957cde0b68dadd22f3658fc7bddb48c3c5805",
+      "stages": [
+        "Taco Bell Marquees"
+      ],
+      "installedHash": "b74e5071bb4d95c0bd43d2e64522581fa5e4df2b24db8e456ec0290dac99e5ba",
+      "resource": "levels.rpf@47ab4b010",
+      "stream": 1,
+      "decodedSize": 52896,
+      "exportName": "fh_shl_05_taco_bomb_sign_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19238565408,
+      "length": 22486,
+      "originalHash": "26f68e2ff34bc2546503acf8f2e4631a0cc1ba996f7c2335c0ecaf5cb6c9f4cc",
+      "stages": [
+        "Taco Bell Marquees"
+      ],
+      "installedHash": "6365bf2e0a09d58ce7b46c23f47fdb741477da7392573547c4192b7af615d51f",
+      "resource": "levels.rpf@47ab52010",
+      "stream": 1,
+      "decodedSize": 52896,
+      "exportName": "fh_shl_05_taco_bomb_sign_02",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19802472464,
+      "length": 9833,
+      "originalHash": "c587e65893d711ba165690186b16dcf9c9a5b5fbad7c4d14af718fc311125f3b",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "0d7d70ea54e695ebe02b4fe8ec2c1715e1eb9b8a8ef4a89db9d0a31bf9c03cb8",
+      "resource": "levels.rpf@49c51c010",
+      "stream": 0,
+      "decodedSize": 50512,
+      "exportName": "fh_shl_05_c_slod_children_am_fakeint_insurance_5m_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19802482304,
+      "length": 334342,
+      "originalHash": "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "Taco Bell Window Type",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "619a36a00f24791bd7baeb9b239d4c5e037775485d2025ef45608a28e5261be4",
+      "resource": "levels.rpf@49c51c010",
+      "stream": 1,
+      "decodedSize": 786432,
+      "exportName": "fh_shl_05_c_slod_children_am_fakeint_insurance_5m_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19802816656,
+      "length": 12585,
+      "originalHash": "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+      "stages": [
+        "taco-exterior-v1.delta"
+      ],
+      "installedHash": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "resource": "levels.rpf@49c51c010",
+      "stream": 2,
+      "decodedSize": 28128,
+      "exportName": "fh_shl_05_c_slod_children_am_fakeint_insurance_5m_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 19852036976,
+      "length": 1868999,
+      "originalHash": "d855d0824a5caae8697a087e64213a625c754ac9a5f211f6046ef917e2c558c1",
+      "stages": [
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "1af312c24047790ae913630334052a9827fdb1034e4be9bb7f42cf4dc63a3824",
+      "resource": "levels.rpf@49f457010",
+      "stream": 2,
+      "decodedSize": 3932160,
+      "exportName": "fh_shl_07_ec_trains_in_forest_01_slod",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 20054777872,
+      "length": 17966,
+      "originalHash": "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+      "stages": [
+        "lights.delta"
+      ],
+      "installedHash": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+      "resource": "levels.rpf@4ab5ba010",
+      "stream": 0,
+      "decodedSize": 65536,
+      "exportName": null,
+      "kind": "resource",
+      "owner": "fh_shl_05_fastfood",
+      "ownerResource": "levels.rpf@479cd3010",
+      "purpleLights": 12
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21191295792,
+      "length": 23853,
+      "originalHash": "7f935b37d8a5a418b5cfe5affabd6dbaadb7ceccbc9c223a3ce00547a380b04f",
+      "stages": [
+        "Taco Bell Marquees"
+      ],
+      "installedHash": "36a5440b9c22b9b3b1ff559db4bbf9d087845575d25d87cb3a402b2ebcce869f",
+      "resource": "levels.rpf@4ef197010",
+      "stream": 1,
+      "decodedSize": 50240,
+      "exportName": "lo_int1_02_fastfood",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21197746192,
+      "length": 24738,
+      "originalHash": "f061250f6bfa15cc6705283af343e080516694ac452317e59fd72959d3c6fc3d",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "39e5828a3b2b3217b781199a2374ce5c5e31ce4e40577b5cbeaf614d5af718dc",
+      "resource": "levels.rpf@4ef7bf010",
+      "stream": 0,
+      "decodedSize": 131072,
+      "exportName": "lo_int1_02_lo_int1_fastfood_shell",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21197779024,
+      "length": 731176,
+      "originalHash": "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "Taco Bell Window Type",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "57e67876bbaba5a898e77cc5301dc50699302dbfbcb63187694e52e964d05f56",
+      "resource": "levels.rpf@4ef7bf010",
+      "stream": 2,
+      "decodedSize": 1703936,
+      "exportName": "lo_int1_02_lo_int1_fastfood_shell",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21198510208,
+      "length": 16024,
+      "originalHash": "261da863f8d26ee3a8711401380457ae790f5be2c569fbf328c6d1625d50e48f",
+      "stages": [
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "2ee9d2e9b728f824d22582da9c2099642ddba70896f33b4b3843798c32c55add",
+      "resource": "levels.rpf@4ef7bf010",
+      "stream": 3,
+      "decodedSize": 36320,
+      "exportName": "lo_int1_02_lo_int1_fastfood_shell",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21287665680,
+      "length": 20021,
+      "originalHash": "8b7797a1d4272cdbd9bc11a25cccf34ce6d5b9508603fa814de4bf626c84c537",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "abb7c0f97714321eacdb7ce90102e3d0d627588ebbd8851120ba84c0d69cba2d",
+      "resource": "levels.rpf@4f4d80010",
+      "stream": 0,
+      "decodedSize": 131072,
+      "exportName": "lo_int1_02_sloda_children_am_e_tower_mono_01b_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21287693632,
+      "length": 1008270,
+      "originalHash": "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "Taco Bell Window Type",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "756bbfc89358ab83c8e67a2ea50de080a49fe7578cbafc61f2408bd1448b788d",
+      "resource": "levels.rpf@4f4d80010",
+      "stream": 2,
+      "decodedSize": 2293760,
+      "exportName": "lo_int1_02_sloda_children_am_e_tower_mono_01b_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21288701904,
+      "length": 570,
+      "originalHash": "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+      "stages": [
+        "taco-exterior-v1.delta"
+      ],
+      "installedHash": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "resource": "levels.rpf@4f4d80010",
+      "stream": 3,
+      "decodedSize": 3936,
+      "exportName": "lo_int1_02_sloda_children_am_e_tower_mono_01b_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21297291280,
+      "length": 44345,
+      "originalHash": "b528608b027b2738bbc97364376945c4d3cc843616d2997c7d05fcd4e011a21c",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "688cc2a99e70cf9dbb06b2469b902c11a667b3e6662188f76978f201bb47feae",
+      "resource": "levels.rpf@4f56ae010",
+      "stream": 0,
+      "decodedSize": 196608,
+      "exportName": "lo_int1_01_ec_huntingblind_01x_slod1",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21297345264,
+      "length": 1650888,
+      "originalHash": "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "7cb5d846c04b673966817ff6a0c951423e21d979e311d9dcc23858f6c37527c6",
+      "resource": "levels.rpf@4f56ae010",
+      "stream": 2,
+      "decodedSize": 4259840,
+      "exportName": "lo_int1_01_ec_huntingblind_01x_slod1",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21298996160,
+      "length": 17741,
+      "originalHash": "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "5583cb839d22d88944537046a7160168f74f0f441e929f6fb039db2ea83b482e",
+      "resource": "levels.rpf@4f56ae010",
+      "stream": 3,
+      "decodedSize": 43280,
+      "exportName": "lo_int1_01_ec_huntingblind_01x_slod1",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 21330591760,
+      "length": 37958,
+      "originalHash": "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+      "stages": [
+        "lights.delta"
+      ],
+      "installedHash": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+      "resource": "levels.rpf@4f7670010",
+      "stream": 0,
+      "decodedSize": 196608,
+      "exportName": null,
+      "kind": "resource",
+      "owner": "lo_int1_02_lo_int1_fastfood_shell",
+      "ownerResource": "levels.rpf@4ef7bf010",
+      "purpleLights": 18
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24410030096,
+      "length": 26628,
+      "originalHash": "ffd594df1ba9970ea39728bb06dd01816500adef9379da680b70bd070c7aa127",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "b5b363cb2bb3f1a1c4cfb6e90e740f9a1559f599068a196fcd73a9c0072db5f4",
+      "resource": "levels.rpf@5aef38010",
+      "stream": 0,
+      "decodedSize": 131072,
+      "exportName": "tw5_11_ffood_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24410066272,
+      "length": 789417,
+      "originalHash": "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "Taco Bell Window Type",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "e237db1931b95906b9b2d66da8820ea482da7ec221f48a79140b590e2ebb998a",
+      "resource": "levels.rpf@5aef38010",
+      "stream": 2,
+      "decodedSize": 2097152,
+      "exportName": "tw5_11_ffood_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24410855696,
+      "length": 2022,
+      "originalHash": "f383d7a616d3f0ff79991eac1dd4cf832dde940af098ca5325b90c6ee142e013",
+      "stages": [
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "dc728e8333b76cf715d8096af2ebb8d7a3bae06ce6f4b2f15006f7386edae92c",
+      "resource": "levels.rpf@5aef38010",
+      "stream": 3,
+      "decodedSize": 5888,
+      "exportName": "tw5_11_ffood_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24410915424,
+      "length": 21039,
+      "originalHash": "063ae41cbe3c4128375aaf22091c66c9f55c7d11147338eb3a127adff369f3e1",
+      "stages": [
+        "Taco Bell Road Sign",
+        "Taco Bell Marquees"
+      ],
+      "installedHash": "cc023d263c1e6b4c1c9e7d3638c9b6b44339c2e4b7d3cd9d878ee1319a791f0e",
+      "resource": "levels.rpf@5af00f010",
+      "stream": 1,
+      "decodedSize": 50576,
+      "exportName": "tw5_11_ffood_01_road_sign",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24464393888,
+      "length": 1029508,
+      "originalHash": "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "TacoBell-Sign"
+      ],
+      "installedHash": "2d5645a8d07fe9b130d6b5d415be9942661c66eaf572e0f7c706ad2fcbdd911c",
+      "resource": "levels.rpf@5b2305010",
+      "stream": 2,
+      "decodedSize": 2752512,
+      "exportName": "tw5_11_structures_slod1_children_am_fakeint_corridor_03_5m_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24465423408,
+      "length": 16706,
+      "originalHash": "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+      "stages": [
+        "taco-exterior-v1.delta"
+      ],
+      "installedHash": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "resource": "levels.rpf@5b2305010",
+      "stream": 3,
+      "decodedSize": 51504,
+      "exportName": "tw5_11_structures_slod1_children_am_fakeint_corridor_03_5m_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 24511078416,
+      "length": 10814,
+      "originalHash": "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+      "stages": [
+        "lights.delta"
+      ],
+      "installedHash": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+      "resource": "levels.rpf@5b4f96010",
+      "stream": 0,
+      "decodedSize": 39440,
+      "exportName": null,
+      "kind": "resource",
+      "owner": "tw5_11_ffood_01",
+      "ownerResource": "levels.rpf@5aef38010",
+      "purpleLights": 3
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28442382352,
+      "length": 34520,
+      "originalHash": "9c9acd181d12a0822a806a1662230ec2900cf95f7e8c8b43256381515cc93f38",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "fc9256141ea925b6549f1b60ac7d5aced971dc9ba205c9e9e3f3564d394ea11f",
+      "resource": "levels.rpf@69f4c5010",
+      "stream": 0,
+      "decodedSize": 196608,
+      "exportName": "nb_lel_01_ffood_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28442420624,
+      "length": 816925,
+      "originalHash": "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "Taco Bell Window Type",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "361d8aa5b3c7a216d2965f0c066693f30c90521a2013dd8be562b47e984f5077",
+      "resource": "levels.rpf@69f4c5010",
+      "stream": 2,
+      "decodedSize": 2031616,
+      "exportName": "nb_lel_01_ffood_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28443237552,
+      "length": 12135,
+      "originalHash": "1d5db9f09bd9787ee92b4862bb8b48a09f9b559d8ba62df1e540d98764d69355",
+      "stages": [
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "9795d1dcd9d6b1cefe2f69995385841a5a7813ae2bdda9a76eeb22720f2df5d9",
+      "resource": "levels.rpf@69f4c5010",
+      "stream": 3,
+      "decodedSize": 25840,
+      "exportName": "nb_lel_01_ffood_01",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28916371472,
+      "length": 39166,
+      "originalHash": "15c6f993d8e08d402007d0263951e7ee293ad346f5e8e29c4c87f7f923406e44",
+      "stages": [
+        "TacoBell-Night"
+      ],
+      "installedHash": "1e93f8f90df0fe6384b6a0621ef5e9ca9f8b561caa2a9b9d5f1640981f0d4daf",
+      "resource": "levels.rpf@6bb8cd010",
+      "stream": 0,
+      "decodedSize": 262144,
+      "exportName": "nb_lel_01_str1_slod_children_am_e_nb_lel_01_policehq_branding_2_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28916413440,
+      "length": 3555643,
+      "originalHash": "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+      "stages": [
+        "taco-exterior-v1.delta",
+        "TacoBell-Sign",
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "2216b8d0bc1ff4aac83a348db0af6f4569767e360ce99498ec68884684bed8a0",
+      "resource": "levels.rpf@6bb8cd010",
+      "stream": 2,
+      "decodedSize": 8912896,
+      "exportName": "nb_lel_01_str1_slod_children_am_e_nb_lel_01_policehq_branding_2_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28919969088,
+      "length": 3473,
+      "originalHash": "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+      "stages": [
+        "taco-exterior-v1.delta"
+      ],
+      "installedHash": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "resource": "levels.rpf@6bb8cd010",
+      "stream": 3,
+      "decodedSize": 15872,
+      "exportName": "nb_lel_01_str1_slod_children_am_e_nb_lel_01_policehq_branding_2_lod_cln",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 28966907184,
+      "length": 2363277,
+      "originalHash": "e4f1fb2d32bfe6e7cef95c525e5664b0ff614bb5ca55d265616e0cbcfbfdad34",
+      "stages": [
+        "TacoBell-DriveThru"
+      ],
+      "installedHash": "e2d0d608978906d2b2c17d3363c292863b53a742b6bebf671868200e115af323",
+      "resource": "levels.rpf@6be8e8010",
+      "stream": 2,
+      "decodedSize": 6160384,
+      "exportName": "nb_lel_01_hangar_sundown_sign_03_slod",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 29105111056,
+      "length": 36064,
+      "originalHash": "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+      "stages": [
+        "lights.delta"
+      ],
+      "installedHash": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+      "resource": "levels.rpf@6c6ccc010",
+      "stream": 0,
+      "decodedSize": 131072,
+      "exportName": null,
+      "kind": "resource",
+      "owner": "nb_lel_01_ffood_01",
+      "ownerResource": "levels.rpf@69f4c5010",
+      "purpleLights": 12
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67790955408,
+      "length": 255839,
+      "originalHash": "fd156f66822abf485791ebf038e05458360009a7256556f65167bc5ddf4e8142",
+      "stages": [
+        "TacoBell-Booths"
+      ],
+      "installedHash": "2bf7e228a502b6532d6164e0ee1251e7550c036a073caff48feabc5a5b035427",
+      "resource": "levels.rpf@fc8a7b010",
+      "stream": 1,
+      "decodedSize": 524288,
+      "exportName": "mint_seating_tacobomb_01a",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67791211248,
+      "length": 20462,
+      "originalHash": "ac0fa5a82a42b632255d16db270218b1c3940a70b2f02f29c281d8c88b96f8d7",
+      "stages": [
+        "TacoBell-Booths"
+      ],
+      "installedHash": "1623371f78d7a4643a93b8fd65b35c3e13398a912ca9a0ca3450ef1fe65b9af9",
+      "resource": "levels.rpf@fc8a7b010",
+      "stream": 2,
+      "decodedSize": 53040,
+      "exportName": "mint_seating_tacobomb_01a",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67791234064,
+      "length": 8264,
+      "originalHash": "7b1c08d989f9a76ab0e73d4d81c2048439cb0e0aafa6fd934cf04df72cd8a4e2",
+      "stages": [
+        "TacoBell-Booths"
+      ],
+      "installedHash": "727d513fc1bc6c2568dfff9b04dee4339bf68cf29376fbe8374605b23e3d5d94",
+      "resource": "levels.rpf@fc8ac2010",
+      "stream": 1,
+      "decodedSize": 20480,
+      "exportName": "mint_seating_tacobomb_01a_batchlod",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67791255696,
+      "length": 163582,
+      "originalHash": "52ddaf786697d087bd2f094837b569c58fd3d533eb65643567f5ff48dbe58cf4",
+      "stages": [
+        "TacoBell-Booths"
+      ],
+      "installedHash": "f96078d0570b615eb0c6f15bd2817f4536ccb882de0db5db3dace509061c891e",
+      "resource": "levels.rpf@fc8ac5010",
+      "stream": 1,
+      "decodedSize": 262144,
+      "exportName": "mint_seating_tacobomb_02a",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67791419280,
+      "length": 15940,
+      "originalHash": "ac2ac4aedbd84b6013d859cfb3ecc59440fa88862e44686f892435fbb5edbe47",
+      "stages": [
+        "TacoBell-Booths"
+      ],
+      "installedHash": "3d574d7a0ecd810c80f36c1005293b7e93456c6bb8459bf8c505c5d156b271df",
+      "resource": "levels.rpf@fc8ac5010",
+      "stream": 2,
+      "decodedSize": 36640,
+      "exportName": "mint_seating_tacobomb_02a",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67791438848,
+      "length": 3130,
+      "originalHash": "5f989a0084dc35a1e5d14d2bd28b7020edba960f509a96053e4ac2917925ff66",
+      "stages": [
+        "TacoBell-Booths"
+      ],
+      "installedHash": "93749e48114dfaaeea6be3be673be7d30593870bc3c130819ffd06108e3ea5d5",
+      "resource": "levels.rpf@fc8af4010",
+      "stream": 1,
+      "decodedSize": 8448,
+      "exportName": "mint_seating_tacobomb_02a_batchlod",
+      "kind": "dr"
+    },
+    {
+      "archive": "levels.rpf",
+      "offset": 67793277968,
+      "length": 1579,
+      "originalHash": "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+      "stages": [
+        "taco-fountain-v1.delta"
+      ],
+      "installedHash": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+      "resource": "levels.rpf@fc8cb5010",
+      "stream": 1,
+      "decodedSize": 3072,
+      "exportName": "prop_am_drinks_dispenser_247_01a_batchlod",
+      "kind": "dr"
+    },
+    {
+      "archive": "packs.rpf",
+      "offset": 113127440,
+      "length": 15592,
+      "originalHash": "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+      "stages": [
+        "taco-uniform-v1.delta"
+      ],
+      "installedHash": "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+      "resource": "packs.rpf@6be3010",
+      "stream": 0,
+      "decodedSize": 131072,
+      "exportName": null,
+      "kind": "resource",
+      "description": "Employee outfit and cap layers, female"
+    },
+    {
+      "archive": "packs.rpf",
+      "offset": 134533136,
+      "length": 15596,
+      "originalHash": "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+      "stages": [
+        "taco-uniform-v1.delta"
+      ],
+      "installedHash": "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90",
+      "resource": "packs.rpf@804d010",
+      "stream": 0,
+      "decodedSize": 131072,
+      "exportName": null,
+      "kind": "resource",
+      "description": "Employee outfit and cap layers, male"
+    },
+    {
+      "archive": "packs.rpf",
+      "offset": 134548736,
+      "length": 32828,
+      "originalHash": "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+      "stages": [
+        "taco-uniform-v1.delta"
+      ],
+      "installedHash": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "resource": "packs.rpf@804d010",
+      "stream": 1,
+      "decodedSize": 40000,
+      "exportName": null,
+      "kind": "resource",
+      "description": "Employee outfit and cap layers, male"
+    }
+  ]
+}

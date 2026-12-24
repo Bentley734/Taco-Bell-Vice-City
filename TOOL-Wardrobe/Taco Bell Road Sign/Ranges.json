@@ -1,0 +1,13 @@
+{
+  "archive": "levels.rpf",
+  "size": 76155065056,
+  "entries": [
+    {
+      "file": "road.z",
+      "offset": 24410915424,
+      "length": 21039,
+      "originalHash": "063ae41cbe3c4128375aaf22091c66c9f55c7d11147338eb3a127adff369f3e1",
+      "installedHash": "7e2d04210340a63352a689e61ef9a176783a647491010b576c0bacc327bbe5bd"
+    }
+  ]
+}

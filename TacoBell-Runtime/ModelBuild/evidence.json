@@ -1,0 +1,1558 @@
+{
+  "manifestHashes": {
+    "TacoBellStandalone": "1756e108fd24f75ad20029211cbf00235394f0aef8b7769c9888247a1e437d19",
+    "TacoBellPurple": "b7c26beb4643c24a5be31aee2b3e93832c56389466677eed5dd598221af48ca0",
+    "TacoBellStaff": "b9978ffb60f4ae91b42a5b58a12093b66be2684e626265564fa3c05c5a6f8cd8",
+    "TacoBellLayers": "6efce3406d0725f8f16b030c5e94f99442c0dd1b4b603b673f60a78bd5892e1d",
+    "TacoBellBlack": "50fc84e0e4a197da47e51f0d2344ea17ff463e1b8c3a13e058de49a62621f9fe",
+    "TacoBellWindows": "ee5fd69747fbf534353b6c7dd1250062226338dfaa8d8bb1856b748b0c2e025d",
+    "CapInk": "083eddaf76c56241ad1a52266e9631110d3ae632fc421d55151f3a3af2cc586c",
+    "Taco Bomb black uniforms": "45185e8d038310ae4d577d951ee4b97d2893121ed8068bff3bf6c6eb7612064c",
+    "Taco Bell Caps": "57c3591797f4271c7bca31a6ce7401cdd37c039a7f8ce869014c153e9c9030e9",
+    "Taco Bell Cap Layers": "e5be5dfe3f0b48e734837e04fdeb7746e0c49acbb7e72bfe0cad54e1241bf3fd",
+    "Taco Bell Exterior": "e9c76026424f47703e583915b9d319cb77550069cb8e244e7cd4677c43bc23fa",
+    "Taco Bell Interior": "a0f8ee63ba25fed374b2caff91df228463319c94c264a306bbf640caf077bcae",
+    "Taco Bell Lights": "9be07dc53e1d68ec89997d8419f360d7a13d4d3c101c7ef78d80ec338ed85297",
+    "Taco Bell Windows": "051ce3ca0cf6c206dcabc1212cd7de59a065e8bc92b041f14aaafa469612a524",
+    "Taco Bell Window Type": "95260f7370d9770e9c2baa74509d4ca2d10a25a71260dd7305bbcba76caa17aa",
+    "Taco Bell Road Sign": "12a7e48a699b80e37d061b149105e49441d799d5da78ccb9347165263ce7aaf7",
+    "Taco Bell Marquees": "143e4b05e5ced3f118dc7bb1b4d27bd32ce442f779711496e463fa79c4702779",
+    "TacoBell-Sign": "de0a29cfe8db5cd21cd867be628eabf6ecc59e8bbbb9e8c7423c4fcdadcef210",
+    "TacoBell-DriveThru": "dd111e68d08d057be8a229a1e470c7450a47d2661292fd3a01f1afb213808114",
+    "TacoBell-Night": "a55a2462dfc9cd6952e2209c0d37fc6e069bcc8550cdf636a0cd39f9e0a8de86",
+    "TacoBell-Booths": "c8b667fad8b4cdbadd1c3a36b76a0ebbecec1e2b4a04b17268ea0baf0732b09c"
+  },
+  "editions": {
+    "TacoBellStandalone": {
+      "levels.rpf.28442420624": "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+      "levels.rpf.24410066272": "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+      "levels.rpf.19223432992": "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+      "levels.rpf.21197779024": "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+      "levels.rpf.28916413440": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "levels.rpf.28919969088": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "levels.rpf.24464393888": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "levels.rpf.24465423408": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "levels.rpf.19802482304": "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+      "levels.rpf.19802816656": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "levels.rpf.21287693632": "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+      "levels.rpf.21288701904": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "levels.rpf.21297345264": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "levels.rpf.21298996160": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+      "levels.rpf.4303839248": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "levels.rpf.4303853616": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "levels.rpf.4304051424": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "levels.rpf.4304537424": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "levels.rpf.4304578688": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "packs.rpf.113127440": "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+      "packs.rpf.134548736": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "levels.rpf.67793277968": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26"
+    },
+    "TacoBellPurple": {
+      "levels.rpf.28442420624": "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+      "levels.rpf.24410066272": "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+      "levels.rpf.19223432992": "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+      "levels.rpf.21197779024": "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+      "levels.rpf.28916413440": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "levels.rpf.28919969088": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "levels.rpf.24464393888": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "levels.rpf.24465423408": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "levels.rpf.19802482304": "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+      "levels.rpf.19802816656": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "levels.rpf.21287693632": "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+      "levels.rpf.21288701904": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "levels.rpf.21297345264": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "levels.rpf.21298996160": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+      "levels.rpf.4303839248": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "levels.rpf.4303853616": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "levels.rpf.4304051424": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "levels.rpf.4304537424": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "levels.rpf.4304578688": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "packs.rpf.113127440": "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+      "packs.rpf.134548736": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "levels.rpf.67793277968": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+      "levels.rpf.20054777872": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+      "levels.rpf.21330591760": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+      "levels.rpf.24511078416": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+      "levels.rpf.29105111056": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c"
+    },
+    "TacoBellStaff": {
+      "levels.rpf.28442420624": "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+      "levels.rpf.24410066272": "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+      "levels.rpf.19223432992": "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+      "levels.rpf.21197779024": "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+      "levels.rpf.28916413440": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "levels.rpf.28919969088": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "levels.rpf.24464393888": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "levels.rpf.24465423408": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "levels.rpf.19802482304": "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+      "levels.rpf.19802816656": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "levels.rpf.21287693632": "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+      "levels.rpf.21288701904": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "levels.rpf.21297345264": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "levels.rpf.21298996160": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+      "levels.rpf.4303839248": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "levels.rpf.4303853616": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "levels.rpf.4304051424": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "levels.rpf.4304537424": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "levels.rpf.4304578688": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "packs.rpf.113127440": "b4b0ca26fc63fc377a5bbd7ea78b79b73a33583a1dd5f2f8f6e81a4286f2a931",
+      "packs.rpf.134548736": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "packs.rpf.134533136": "5c088f6fd31fd1d2ab5c0e57407c80e2e23491e37fa5772319134bca44ae1b46",
+      "levels.rpf.67793277968": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+      "levels.rpf.20054777872": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+      "levels.rpf.21330591760": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+      "levels.rpf.24511078416": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+      "levels.rpf.29105111056": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c"
+    },
+    "TacoBellLayers": {
+      "levels.rpf.28442420624": "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+      "levels.rpf.24410066272": "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+      "levels.rpf.19223432992": "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+      "levels.rpf.21197779024": "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+      "levels.rpf.28916413440": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "levels.rpf.28919969088": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "levels.rpf.24464393888": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "levels.rpf.24465423408": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "levels.rpf.19802482304": "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+      "levels.rpf.19802816656": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "levels.rpf.21287693632": "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+      "levels.rpf.21288701904": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "levels.rpf.21297345264": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "levels.rpf.21298996160": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+      "levels.rpf.4303839248": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "levels.rpf.4303853616": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "levels.rpf.4304051424": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "levels.rpf.4304537424": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "levels.rpf.4304578688": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "packs.rpf.113127440": "b865042e8352f5545cf29d010ba036cc8e577394e7856845f95e66bc8c1ed096",
+      "packs.rpf.134548736": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "packs.rpf.134533136": "388787c629e4fc11e78228bc757ad6d877c3c68197bb688fc05997e5cbbc77c0",
+      "levels.rpf.67793277968": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+      "levels.rpf.20054777872": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+      "levels.rpf.21330591760": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+      "levels.rpf.24511078416": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+      "levels.rpf.29105111056": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c"
+    },
+    "TacoBellBlack": {
+      "levels.rpf.28442420624": "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+      "levels.rpf.24410066272": "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+      "levels.rpf.19223432992": "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+      "levels.rpf.21197779024": "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+      "levels.rpf.28916413440": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "levels.rpf.28919969088": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "levels.rpf.24464393888": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "levels.rpf.24465423408": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "levels.rpf.19802482304": "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+      "levels.rpf.19802816656": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "levels.rpf.21287693632": "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+      "levels.rpf.21288701904": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "levels.rpf.21297345264": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "levels.rpf.21298996160": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+      "levels.rpf.4303839248": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "levels.rpf.4303853616": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "levels.rpf.4304051424": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "levels.rpf.4304537424": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "levels.rpf.4304578688": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "packs.rpf.113127440": "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+      "packs.rpf.134548736": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "packs.rpf.134533136": "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90",
+      "levels.rpf.67793277968": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+      "levels.rpf.20054777872": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+      "levels.rpf.21330591760": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+      "levels.rpf.24511078416": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+      "levels.rpf.29105111056": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+      "data.rpf.450957648": "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+      "data.rpf.451068224": "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935"
+    },
+    "TacoBellWindows": {
+      "levels.rpf.28442420624": "955a7ce98df6391e46e0e84ace640f8050c0b88e53e89faf2dfa862a40ee6183",
+      "levels.rpf.24410066272": "fa44ce59e5438161db6823b434e1dac534d21108106b96020791bb1a8211fe90",
+      "levels.rpf.19223432992": "6aecd2521d832b15ae87e89d27ab06ed2892ee5e16788454bfc3b0badb633873",
+      "levels.rpf.21197779024": "d3ac1cc9babeb7186763fd3140994ba41a3c02faa105999302e60725c398eef5",
+      "levels.rpf.28916413440": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "levels.rpf.28919969088": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+      "levels.rpf.24464393888": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "levels.rpf.24465423408": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+      "levels.rpf.19802482304": "d6fa97572336055c114de440affa6d86fc18fe4a70283b9ab17a2649b2e295fd",
+      "levels.rpf.19802816656": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+      "levels.rpf.21287693632": "aec74ba27d285740eea2998a73f4d89d38bf0f9d354296e7cfaf8678898e4087",
+      "levels.rpf.21288701904": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+      "levels.rpf.21297345264": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "levels.rpf.21298996160": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+      "levels.rpf.4303839248": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+      "levels.rpf.4303853616": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+      "levels.rpf.4304051424": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+      "levels.rpf.4304537424": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+      "levels.rpf.4304578688": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+      "packs.rpf.113127440": "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+      "packs.rpf.134548736": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "packs.rpf.134533136": "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90",
+      "levels.rpf.67793277968": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+      "levels.rpf.20054777872": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+      "levels.rpf.21330591760": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+      "levels.rpf.24511078416": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+      "levels.rpf.29105111056": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+      "data.rpf.450957648": "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+      "data.rpf.451068224": "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935"
+    },
+    "CapInk": {
+      "data.rpf.450957648": "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+      "data.rpf.451068224": "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935",
+      "packs.rpf.113127440": "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+      "packs.rpf.134533136": "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90"
+    }
+  },
+  "paths": {
+    "levels.rpf.28442420624": [
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "TacoBellStandalone"
+      ],
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "TacoBellPurple"
+      ],
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "TacoBellStaff"
+      ],
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "TacoBellLayers"
+      ],
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "TacoBellBlack"
+      ],
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "955a7ce98df6391e46e0e84ace640f8050c0b88e53e89faf2dfa862a40ee6183",
+        "TacoBellWindows"
+      ],
+      [
+        "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "Taco Bell Exterior"
+      ],
+      [
+        "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40",
+        "955a7ce98df6391e46e0e84ace640f8050c0b88e53e89faf2dfa862a40ee6183",
+        "Taco Bell Windows"
+      ],
+      [
+        "955a7ce98df6391e46e0e84ace640f8050c0b88e53e89faf2dfa862a40ee6183",
+        "6dad3a62fd86ab16b061f59a38ac44299ca862d2b09eed2d4d6462bbcba6f1f3",
+        "Taco Bell Window Type"
+      ],
+      [
+        "6dad3a62fd86ab16b061f59a38ac44299ca862d2b09eed2d4d6462bbcba6f1f3",
+        "5d2abdf29c5a2972728ee69e6d3ff48dd40a34b9f4db5c32ab33bbebdaa0c741",
+        "TacoBell-Sign"
+      ],
+      [
+        "5d2abdf29c5a2972728ee69e6d3ff48dd40a34b9f4db5c32ab33bbebdaa0c741",
+        "361d8aa5b3c7a216d2965f0c066693f30c90521a2013dd8be562b47e984f5077",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.24410066272": [
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "TacoBellStandalone"
+      ],
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "TacoBellPurple"
+      ],
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "TacoBellStaff"
+      ],
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "TacoBellLayers"
+      ],
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "TacoBellBlack"
+      ],
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "fa44ce59e5438161db6823b434e1dac534d21108106b96020791bb1a8211fe90",
+        "TacoBellWindows"
+      ],
+      [
+        "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "Taco Bell Exterior"
+      ],
+      [
+        "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1",
+        "fa44ce59e5438161db6823b434e1dac534d21108106b96020791bb1a8211fe90",
+        "Taco Bell Windows"
+      ],
+      [
+        "fa44ce59e5438161db6823b434e1dac534d21108106b96020791bb1a8211fe90",
+        "b1b96e4a8174180c29de25ba40183699220e67cbe777440ab2cbf07e5f60ecc5",
+        "Taco Bell Window Type"
+      ],
+      [
+        "b1b96e4a8174180c29de25ba40183699220e67cbe777440ab2cbf07e5f60ecc5",
+        "372b75e1dc782044f8a1ea76fbe9a1767f6eaa978ff5ab07e85fec55e81e0054",
+        "TacoBell-Sign"
+      ],
+      [
+        "372b75e1dc782044f8a1ea76fbe9a1767f6eaa978ff5ab07e85fec55e81e0054",
+        "e237db1931b95906b9b2d66da8820ea482da7ec221f48a79140b590e2ebb998a",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.19223432992": [
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "TacoBellStandalone"
+      ],
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "TacoBellPurple"
+      ],
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "TacoBellStaff"
+      ],
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "TacoBellLayers"
+      ],
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "TacoBellBlack"
+      ],
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "6aecd2521d832b15ae87e89d27ab06ed2892ee5e16788454bfc3b0badb633873",
+        "TacoBellWindows"
+      ],
+      [
+        "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "Taco Bell Exterior"
+      ],
+      [
+        "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d",
+        "6aecd2521d832b15ae87e89d27ab06ed2892ee5e16788454bfc3b0badb633873",
+        "Taco Bell Windows"
+      ],
+      [
+        "6aecd2521d832b15ae87e89d27ab06ed2892ee5e16788454bfc3b0badb633873",
+        "bc9eea82b28de49cf7c3c8f0b7d475d100c1c623acbc50c7c477a286d037aca5",
+        "Taco Bell Window Type"
+      ],
+      [
+        "bc9eea82b28de49cf7c3c8f0b7d475d100c1c623acbc50c7c477a286d037aca5",
+        "e9aaec81788da250f13e0dd2ae42e7edb24960cf15b518c140e76b1a2d732532",
+        "TacoBell-Sign"
+      ],
+      [
+        "e9aaec81788da250f13e0dd2ae42e7edb24960cf15b518c140e76b1a2d732532",
+        "dfaa865a0f684d64ec75fada4c9af6bd1e2a9951859397c6fa97396279b75855",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.21197779024": [
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "TacoBellStandalone"
+      ],
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "TacoBellPurple"
+      ],
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "TacoBellStaff"
+      ],
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "TacoBellLayers"
+      ],
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "TacoBellBlack"
+      ],
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "d3ac1cc9babeb7186763fd3140994ba41a3c02faa105999302e60725c398eef5",
+        "TacoBellWindows"
+      ],
+      [
+        "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "Taco Bell Exterior"
+      ],
+      [
+        "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230",
+        "d3ac1cc9babeb7186763fd3140994ba41a3c02faa105999302e60725c398eef5",
+        "Taco Bell Windows"
+      ],
+      [
+        "d3ac1cc9babeb7186763fd3140994ba41a3c02faa105999302e60725c398eef5",
+        "6df22a0341d6edfa180b11e5895b536ce2581fa7cd577bc15c1042b353695d3f",
+        "Taco Bell Window Type"
+      ],
+      [
+        "6df22a0341d6edfa180b11e5895b536ce2581fa7cd577bc15c1042b353695d3f",
+        "0190248c91ccb9c3492ea9e22f02203dc77951b9bcc5085637d0347453fe03f1",
+        "TacoBell-Sign"
+      ],
+      [
+        "0190248c91ccb9c3492ea9e22f02203dc77951b9bcc5085637d0347453fe03f1",
+        "57e67876bbaba5a898e77cc5301dc50699302dbfbcb63187694e52e964d05f56",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.28916413440": [
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "TacoBellStandalone"
+      ],
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "TacoBellPurple"
+      ],
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "TacoBellStaff"
+      ],
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "TacoBellLayers"
+      ],
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "TacoBellBlack"
+      ],
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "TacoBellWindows"
+      ],
+      [
+        "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "Taco Bell Exterior"
+      ],
+      [
+        "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+        "42583bade7ba0379e1da8e016e323d714412240d497aaa56156aea6c0c83f52e",
+        "TacoBell-Sign"
+      ],
+      [
+        "42583bade7ba0379e1da8e016e323d714412240d497aaa56156aea6c0c83f52e",
+        "2216b8d0bc1ff4aac83a348db0af6f4569767e360ce99498ec68884684bed8a0",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.28919969088": [
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "TacoBellStandalone"
+      ],
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "TacoBellPurple"
+      ],
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "TacoBellStaff"
+      ],
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "TacoBellLayers"
+      ],
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "TacoBellBlack"
+      ],
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "TacoBellWindows"
+      ],
+      [
+        "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd",
+        "Taco Bell Exterior"
+      ]
+    ],
+    "levels.rpf.24464393888": [
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "TacoBellStandalone"
+      ],
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "TacoBellPurple"
+      ],
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "TacoBellStaff"
+      ],
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "TacoBellLayers"
+      ],
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "TacoBellBlack"
+      ],
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "TacoBellWindows"
+      ],
+      [
+        "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "Taco Bell Exterior"
+      ],
+      [
+        "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+        "2d5645a8d07fe9b130d6b5d415be9942661c66eaf572e0f7c706ad2fcbdd911c",
+        "TacoBell-Sign"
+      ]
+    ],
+    "levels.rpf.24465423408": [
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "TacoBellStandalone"
+      ],
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "TacoBellPurple"
+      ],
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "TacoBellStaff"
+      ],
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "TacoBellLayers"
+      ],
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "TacoBellBlack"
+      ],
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "TacoBellWindows"
+      ],
+      [
+        "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf",
+        "Taco Bell Exterior"
+      ]
+    ],
+    "levels.rpf.19802482304": [
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "TacoBellStandalone"
+      ],
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "TacoBellPurple"
+      ],
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "TacoBellStaff"
+      ],
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "TacoBellLayers"
+      ],
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "TacoBellBlack"
+      ],
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "d6fa97572336055c114de440affa6d86fc18fe4a70283b9ab17a2649b2e295fd",
+        "TacoBellWindows"
+      ],
+      [
+        "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "Taco Bell Exterior"
+      ],
+      [
+        "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6",
+        "d6fa97572336055c114de440affa6d86fc18fe4a70283b9ab17a2649b2e295fd",
+        "Taco Bell Windows"
+      ],
+      [
+        "d6fa97572336055c114de440affa6d86fc18fe4a70283b9ab17a2649b2e295fd",
+        "91cd80586cd1aee563cafe7f3cbd2fa05f9562a7bdca91b23e7b6c64689e6a40",
+        "Taco Bell Window Type"
+      ],
+      [
+        "91cd80586cd1aee563cafe7f3cbd2fa05f9562a7bdca91b23e7b6c64689e6a40",
+        "1bda0a0fa46e63e898ba4b32bb0032d1e157c9c2e4e6b2b40879777802c4122a",
+        "TacoBell-Sign"
+      ],
+      [
+        "1bda0a0fa46e63e898ba4b32bb0032d1e157c9c2e4e6b2b40879777802c4122a",
+        "619a36a00f24791bd7baeb9b239d4c5e037775485d2025ef45608a28e5261be4",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.19802816656": [
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "TacoBellStandalone"
+      ],
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "TacoBellPurple"
+      ],
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "TacoBellStaff"
+      ],
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "TacoBellLayers"
+      ],
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "TacoBellBlack"
+      ],
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "TacoBellWindows"
+      ],
+      [
+        "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643",
+        "Taco Bell Exterior"
+      ]
+    ],
+    "levels.rpf.21287693632": [
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "TacoBellStandalone"
+      ],
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "TacoBellPurple"
+      ],
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "TacoBellStaff"
+      ],
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "TacoBellLayers"
+      ],
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "TacoBellBlack"
+      ],
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "aec74ba27d285740eea2998a73f4d89d38bf0f9d354296e7cfaf8678898e4087",
+        "TacoBellWindows"
+      ],
+      [
+        "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "Taco Bell Exterior"
+      ],
+      [
+        "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2",
+        "aec74ba27d285740eea2998a73f4d89d38bf0f9d354296e7cfaf8678898e4087",
+        "Taco Bell Windows"
+      ],
+      [
+        "aec74ba27d285740eea2998a73f4d89d38bf0f9d354296e7cfaf8678898e4087",
+        "418b40fb10fc7900711240017d371d93e19205d8c8df1945b0bdf8cfebe2fe19",
+        "Taco Bell Window Type"
+      ],
+      [
+        "418b40fb10fc7900711240017d371d93e19205d8c8df1945b0bdf8cfebe2fe19",
+        "d6c9d7ba77c03005768a91cf29dd1b38770091e532f2aca9b3e55fd4b3fcc8f9",
+        "TacoBell-Sign"
+      ],
+      [
+        "d6c9d7ba77c03005768a91cf29dd1b38770091e532f2aca9b3e55fd4b3fcc8f9",
+        "756bbfc89358ab83c8e67a2ea50de080a49fe7578cbafc61f2408bd1448b788d",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.21288701904": [
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "TacoBellStandalone"
+      ],
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "TacoBellPurple"
+      ],
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "TacoBellStaff"
+      ],
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "TacoBellLayers"
+      ],
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "TacoBellBlack"
+      ],
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "TacoBellWindows"
+      ],
+      [
+        "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948",
+        "Taco Bell Exterior"
+      ]
+    ],
+    "levels.rpf.21297345264": [
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "TacoBellStandalone"
+      ],
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "TacoBellPurple"
+      ],
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "TacoBellStaff"
+      ],
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "TacoBellLayers"
+      ],
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "TacoBellBlack"
+      ],
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "TacoBellWindows"
+      ],
+      [
+        "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "Taco Bell Exterior"
+      ],
+      [
+        "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+        "da95fe453b9347ddab52bedb4f9abee2a447729b219e08b03c2dd7d9b33cb432",
+        "TacoBell-Sign"
+      ],
+      [
+        "da95fe453b9347ddab52bedb4f9abee2a447729b219e08b03c2dd7d9b33cb432",
+        "7cb5d846c04b673966817ff6a0c951423e21d979e311d9dcc23858f6c37527c6",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.21298996160": [
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "TacoBellStandalone"
+      ],
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "TacoBellPurple"
+      ],
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "TacoBellStaff"
+      ],
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "TacoBellLayers"
+      ],
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "TacoBellBlack"
+      ],
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "TacoBellWindows"
+      ],
+      [
+        "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "Taco Bell Exterior"
+      ],
+      [
+        "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025",
+        "5583cb839d22d88944537046a7160168f74f0f441e929f6fb039db2ea83b482e",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.4303839248": [
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "TacoBellStandalone"
+      ],
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "TacoBellPurple"
+      ],
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "TacoBellStaff"
+      ],
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "TacoBellLayers"
+      ],
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "TacoBellBlack"
+      ],
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "TacoBellWindows"
+      ],
+      [
+        "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1",
+        "Taco Bell Interior"
+      ]
+    ],
+    "levels.rpf.4303853616": [
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "TacoBellStandalone"
+      ],
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "TacoBellPurple"
+      ],
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "TacoBellStaff"
+      ],
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "TacoBellLayers"
+      ],
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "TacoBellBlack"
+      ],
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "TacoBellWindows"
+      ],
+      [
+        "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7",
+        "Taco Bell Interior"
+      ]
+    ],
+    "levels.rpf.4304051424": [
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "TacoBellStandalone"
+      ],
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "TacoBellPurple"
+      ],
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "TacoBellStaff"
+      ],
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "TacoBellLayers"
+      ],
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "TacoBellBlack"
+      ],
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "TacoBellWindows"
+      ],
+      [
+        "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a",
+        "Taco Bell Interior"
+      ]
+    ],
+    "levels.rpf.4304537424": [
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "TacoBellStandalone"
+      ],
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "TacoBellPurple"
+      ],
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "TacoBellStaff"
+      ],
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "TacoBellLayers"
+      ],
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "TacoBellBlack"
+      ],
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "TacoBellWindows"
+      ],
+      [
+        "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f",
+        "Taco Bell Interior"
+      ]
+    ],
+    "levels.rpf.4304578688": [
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "TacoBellStandalone"
+      ],
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "TacoBellPurple"
+      ],
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "TacoBellStaff"
+      ],
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "TacoBellLayers"
+      ],
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "TacoBellBlack"
+      ],
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "TacoBellWindows"
+      ],
+      [
+        "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680",
+        "Taco Bell Interior"
+      ]
+    ],
+    "packs.rpf.113127440": [
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+        "TacoBellStandalone"
+      ],
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+        "TacoBellPurple"
+      ],
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "b4b0ca26fc63fc377a5bbd7ea78b79b73a33583a1dd5f2f8f6e81a4286f2a931",
+        "TacoBellStaff"
+      ],
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "b865042e8352f5545cf29d010ba036cc8e577394e7856845f95e66bc8c1ed096",
+        "TacoBellLayers"
+      ],
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+        "TacoBellBlack"
+      ],
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+        "TacoBellWindows"
+      ],
+      [
+        "b865042e8352f5545cf29d010ba036cc8e577394e7856845f95e66bc8c1ed096",
+        "374861505444c7d1191aadaf0c0f15b7fb739ce92672acf9a0a5efe2a3d32d6a",
+        "CapInk"
+      ],
+      [
+        "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+        "Taco Bomb black uniforms"
+      ],
+      [
+        "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+        "b4b0ca26fc63fc377a5bbd7ea78b79b73a33583a1dd5f2f8f6e81a4286f2a931",
+        "Taco Bell Caps"
+      ],
+      [
+        "b4b0ca26fc63fc377a5bbd7ea78b79b73a33583a1dd5f2f8f6e81a4286f2a931",
+        "b865042e8352f5545cf29d010ba036cc8e577394e7856845f95e66bc8c1ed096",
+        "Taco Bell Cap Layers"
+      ]
+    ],
+    "packs.rpf.134548736": [
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "TacoBellStandalone"
+      ],
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "TacoBellPurple"
+      ],
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "TacoBellStaff"
+      ],
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "TacoBellLayers"
+      ],
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "TacoBellBlack"
+      ],
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "TacoBellWindows"
+      ],
+      [
+        "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+        "Taco Bomb black uniforms"
+      ]
+    ],
+    "levels.rpf.67793277968": [
+      [
+        "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+        "TacoBellStandalone"
+      ],
+      [
+        "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+        "TacoBellPurple"
+      ],
+      [
+        "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+        "TacoBellStaff"
+      ],
+      [
+        "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+        "TacoBellLayers"
+      ],
+      [
+        "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+        "TacoBellBlack"
+      ],
+      [
+        "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26",
+        "TacoBellWindows"
+      ]
+    ],
+    "levels.rpf.20054777872": [
+      [
+        "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+        "TacoBellPurple"
+      ],
+      [
+        "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+        "TacoBellStaff"
+      ],
+      [
+        "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+        "TacoBellLayers"
+      ],
+      [
+        "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+        "TacoBellBlack"
+      ],
+      [
+        "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+        "TacoBellWindows"
+      ],
+      [
+        "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac",
+        "Taco Bell Lights"
+      ]
+    ],
+    "levels.rpf.21330591760": [
+      [
+        "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+        "TacoBellPurple"
+      ],
+      [
+        "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+        "TacoBellStaff"
+      ],
+      [
+        "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+        "TacoBellLayers"
+      ],
+      [
+        "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+        "TacoBellBlack"
+      ],
+      [
+        "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+        "TacoBellWindows"
+      ],
+      [
+        "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027",
+        "Taco Bell Lights"
+      ]
+    ],
+    "levels.rpf.24511078416": [
+      [
+        "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+        "TacoBellPurple"
+      ],
+      [
+        "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+        "TacoBellStaff"
+      ],
+      [
+        "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+        "TacoBellLayers"
+      ],
+      [
+        "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+        "TacoBellBlack"
+      ],
+      [
+        "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+        "TacoBellWindows"
+      ],
+      [
+        "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9",
+        "Taco Bell Lights"
+      ]
+    ],
+    "levels.rpf.29105111056": [
+      [
+        "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+        "TacoBellPurple"
+      ],
+      [
+        "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+        "TacoBellStaff"
+      ],
+      [
+        "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+        "TacoBellLayers"
+      ],
+      [
+        "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+        "TacoBellBlack"
+      ],
+      [
+        "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+        "TacoBellWindows"
+      ],
+      [
+        "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c",
+        "Taco Bell Lights"
+      ]
+    ],
+    "packs.rpf.134533136": [
+      [
+        "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+        "5c088f6fd31fd1d2ab5c0e57407c80e2e23491e37fa5772319134bca44ae1b46",
+        "TacoBellStaff"
+      ],
+      [
+        "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+        "388787c629e4fc11e78228bc757ad6d877c3c68197bb688fc05997e5cbbc77c0",
+        "TacoBellLayers"
+      ],
+      [
+        "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+        "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90",
+        "TacoBellBlack"
+      ],
+      [
+        "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+        "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90",
+        "TacoBellWindows"
+      ],
+      [
+        "388787c629e4fc11e78228bc757ad6d877c3c68197bb688fc05997e5cbbc77c0",
+        "3277e31fb6cbf05c8d0b3ce61a682f5ca6920ef4a2e47cc10722bea2f858ad90",
+        "CapInk"
+      ],
+      [
+        "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+        "5c088f6fd31fd1d2ab5c0e57407c80e2e23491e37fa5772319134bca44ae1b46",
+        "Taco Bell Caps"
+      ],
+      [
+        "5c088f6fd31fd1d2ab5c0e57407c80e2e23491e37fa5772319134bca44ae1b46",
+        "388787c629e4fc11e78228bc757ad6d877c3c68197bb688fc05997e5cbbc77c0",
+        "Taco Bell Cap Layers"
+      ]
+    ],
+    "data.rpf.450957648": [
+      [
+        "652dcf61b7ae8cf66c3c7ea4e03078f47921d7fd698217e79c3042b920e1f3e7",
+        "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+        "TacoBellBlack"
+      ],
+      [
+        "652dcf61b7ae8cf66c3c7ea4e03078f47921d7fd698217e79c3042b920e1f3e7",
+        "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+        "TacoBellWindows"
+      ],
+      [
+        "652dcf61b7ae8cf66c3c7ea4e03078f47921d7fd698217e79c3042b920e1f3e7",
+        "f62d036cafb040e7b486aa88985e3059cbc1ba0937a5e0830740e667a0caa6a3",
+        "CapInk"
+      ]
+    ],
+    "data.rpf.451068224": [
+      [
+        "88c7c35a161d54a438b8efb124c9ea09f1e829d0e48a2a2da7e8c9159e5702e6",
+        "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935",
+        "TacoBellBlack"
+      ],
+      [
+        "88c7c35a161d54a438b8efb124c9ea09f1e829d0e48a2a2da7e8c9159e5702e6",
+        "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935",
+        "TacoBellWindows"
+      ],
+      [
+        "88c7c35a161d54a438b8efb124c9ea09f1e829d0e48a2a2da7e8c9159e5702e6",
+        "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935",
+        "CapInk"
+      ],
+      [
+        "4b7ec6e0f485d4bd6650b1ca057e9dc6246f6064320d21aa5d27ffb56d1fe935",
+        "58f797709b38505db36c97f1bbf0d3e14a73fbec4b65c7f5c80c3c6f7156c3a4",
+        "TacoBell-BackPrint"
+      ]
+    ],
+    "levels.rpf.24410915424": [
+      [
+        "063ae41cbe3c4128375aaf22091c66c9f55c7d11147338eb3a127adff369f3e1",
+        "7e2d04210340a63352a689e61ef9a176783a647491010b576c0bacc327bbe5bd",
+        "Taco Bell Road Sign"
+      ],
+      [
+        "7e2d04210340a63352a689e61ef9a176783a647491010b576c0bacc327bbe5bd",
+        "cc023d263c1e6b4c1c9e7d3638c9b6b44339c2e4b7d3cd9d878ee1319a791f0e",
+        "Taco Bell Marquees"
+      ]
+    ],
+    "levels.rpf.19238536656": [
+      [
+        "da115160f2facf56cf23af82413957cde0b68dadd22f3658fc7bddb48c3c5805",
+        "b74e5071bb4d95c0bd43d2e64522581fa5e4df2b24db8e456ec0290dac99e5ba",
+        "Taco Bell Marquees"
+      ]
+    ],
+    "levels.rpf.19238565408": [
+      [
+        "26f68e2ff34bc2546503acf8f2e4631a0cc1ba996f7c2335c0ecaf5cb6c9f4cc",
+        "6365bf2e0a09d58ce7b46c23f47fdb741477da7392573547c4192b7af615d51f",
+        "Taco Bell Marquees"
+      ]
+    ],
+    "levels.rpf.21191295792": [
+      [
+        "7f935b37d8a5a418b5cfe5affabd6dbaadb7ceccbc9c223a3ce00547a380b04f",
+        "36a5440b9c22b9b3b1ff559db4bbf9d087845575d25d87cb3a402b2ebcce869f",
+        "Taco Bell Marquees"
+      ]
+    ],
+    "levels.rpf.19224197424": [
+      [
+        "10d965f457a6a8c71c4a39fbc2dee82631ab4405158333cc0a910b077e4c6378",
+        "f200e6deaae3b84de525c573d8fd0e9bf075e9e3b0cbe41cba59d1038e116b4f",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.19852036976": [
+      [
+        "d855d0824a5caae8697a087e64213a625c754ac9a5f211f6046ef917e2c558c1",
+        "1af312c24047790ae913630334052a9827fdb1034e4be9bb7f42cf4dc63a3824",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.21198510208": [
+      [
+        "261da863f8d26ee3a8711401380457ae790f5be2c569fbf328c6d1625d50e48f",
+        "2ee9d2e9b728f824d22582da9c2099642ddba70896f33b4b3843798c32c55add",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.24410855696": [
+      [
+        "f383d7a616d3f0ff79991eac1dd4cf832dde940af098ca5325b90c6ee142e013",
+        "dc728e8333b76cf715d8096af2ebb8d7a3bae06ce6f4b2f15006f7386edae92c",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.28443237552": [
+      [
+        "1d5db9f09bd9787ee92b4862bb8b48a09f9b559d8ba62df1e540d98764d69355",
+        "9795d1dcd9d6b1cefe2f69995385841a5a7813ae2bdda9a76eeb22720f2df5d9",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.28966907184": [
+      [
+        "e4f1fb2d32bfe6e7cef95c525e5664b0ff614bb5ca55d265616e0cbcfbfdad34",
+        "e2d0d608978906d2b2c17d3363c292863b53a742b6bebf671868200e115af323",
+        "TacoBell-DriveThru"
+      ]
+    ],
+    "levels.rpf.19223359504": [
+      [
+        "83c2708892d9adfacc804c6a080e8be104abfedeefd059809f4ae574f65f5a02",
+        "730e7eba0babf3a7675b884720f9e729fb8432ad58a87642109ec5c9cc77e114",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.19802472464": [
+      [
+        "c587e65893d711ba165690186b16dcf9c9a5b5fbad7c4d14af718fc311125f3b",
+        "0d7d70ea54e695ebe02b4fe8ec2c1715e1eb9b8a8ef4a89db9d0a31bf9c03cb8",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.21197746192": [
+      [
+        "f061250f6bfa15cc6705283af343e080516694ac452317e59fd72959d3c6fc3d",
+        "39e5828a3b2b3217b781199a2374ce5c5e31ce4e40577b5cbeaf614d5af718dc",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.21287665680": [
+      [
+        "8b7797a1d4272cdbd9bc11a25cccf34ce6d5b9508603fa814de4bf626c84c537",
+        "abb7c0f97714321eacdb7ce90102e3d0d627588ebbd8851120ba84c0d69cba2d",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.21297291280": [
+      [
+        "b528608b027b2738bbc97364376945c4d3cc843616d2997c7d05fcd4e011a21c",
+        "688cc2a99e70cf9dbb06b2469b902c11a667b3e6662188f76978f201bb47feae",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.24410030096": [
+      [
+        "ffd594df1ba9970ea39728bb06dd01816500adef9379da680b70bd070c7aa127",
+        "b5b363cb2bb3f1a1c4cfb6e90e740f9a1559f599068a196fcd73a9c0072db5f4",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.28442382352": [
+      [
+        "9c9acd181d12a0822a806a1662230ec2900cf95f7e8c8b43256381515cc93f38",
+        "fc9256141ea925b6549f1b60ac7d5aced971dc9ba205c9e9e3f3564d394ea11f",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.28916371472": [
+      [
+        "15c6f993d8e08d402007d0263951e7ee293ad346f5e8e29c4c87f7f923406e44",
+        "1e93f8f90df0fe6384b6a0621ef5e9ca9f8b561caa2a9b9d5f1640981f0d4daf",
+        "TacoBell-Night"
+      ]
+    ],
+    "levels.rpf.67790955408": [
+      [
+        "fd156f66822abf485791ebf038e05458360009a7256556f65167bc5ddf4e8142",
+        "2bf7e228a502b6532d6164e0ee1251e7550c036a073caff48feabc5a5b035427",
+        "TacoBell-Booths"
+      ]
+    ],
+    "levels.rpf.67791211248": [
+      [
+        "ac0fa5a82a42b632255d16db270218b1c3940a70b2f02f29c281d8c88b96f8d7",
+        "1623371f78d7a4643a93b8fd65b35c3e13398a912ca9a0ca3450ef1fe65b9af9",
+        "TacoBell-Booths"
+      ]
+    ],
+    "levels.rpf.67791234064": [
+      [
+        "7b1c08d989f9a76ab0e73d4d81c2048439cb0e0aafa6fd934cf04df72cd8a4e2",
+        "727d513fc1bc6c2568dfff9b04dee4339bf68cf29376fbe8374605b23e3d5d94",
+        "TacoBell-Booths"
+      ]
+    ],
+    "levels.rpf.67791255696": [
+      [
+        "52ddaf786697d087bd2f094837b569c58fd3d533eb65643567f5ff48dbe58cf4",
+        "f96078d0570b615eb0c6f15bd2817f4536ccb882de0db5db3dace509061c891e",
+        "TacoBell-Booths"
+      ]
+    ],
+    "levels.rpf.67791419280": [
+      [
+        "ac2ac4aedbd84b6013d859cfb3ecc59440fa88862e44686f892435fbb5edbe47",
+        "3d574d7a0ecd810c80f36c1005293b7e93456c6bb8459bf8c505c5d156b271df",
+        "TacoBell-Booths"
+      ]
+    ],
+    "levels.rpf.67791438848": [
+      [
+        "5f989a0084dc35a1e5d14d2bd28b7020edba960f509a96053e4ac2917925ff66",
+        "93749e48114dfaaeea6be3be673be7d30593870bc3c130819ffd06108e3ea5d5",
+        "TacoBell-Booths"
+      ]
+    ]
+  }
+}

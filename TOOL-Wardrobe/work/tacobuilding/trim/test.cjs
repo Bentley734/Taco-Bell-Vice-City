@@ -1,0 +1,6 @@
+const fs=require('fs'),pt=require('path')
+function model(id){const file=fs.globSync('work/tacobuilding/{trim/extract,sign/main}/models/levels/*'+id+'/model.json')[0];const dir=pt.dirname(file);let j=JSON.parse(fs.readFileSync(file)), m=JSON.parse(fs.readFileSync(pt.join(dir,'materials.json'))).materials;return {file,dir,j,m}}
+let {file,dir,j,m}=model('69f4c5010')
+function readGlb(dir){let b=fs.readFileSync(pt.join(dir,'model.glb')),l=b.readUInt32LE(12),g=JSON.parse(b.toString('utf8',20,20+l));let bin=b.subarray(28+l);function data(i){let a=g.accessors[i],v=g.bufferViews[a.bufferView],off=(v.byteOffset||0)+(a.byteOffset||0),n=a.type==='SCALAR'?1:+a.type[3],size={5126:4,5121:1,5123:2,5125:4}[a.componentType],read={5126:'readFloatLE',5121:'readUInt8',5123:'readUInt16LE',5125:'readUInt32LE'}[a.componentType];return Array.from({length:a.count},(_,i)=>Array.from({length:n},(_,j)=>bin[read](off+i*(v.byteStride||n*size)+j*size)))}return {g,data}}
+let {g,data}=readGlb(dir)
+for(let ix of [0,15,60]){let p=g.meshes[ix].primitives[0],v=data(p.attributes.POSITION),q={};for(let [x,y,z] of v){let key=(Math.floor(y*2)/2).toFixed(1);q[key]=(q[key]||0)+1};console.log(ix,q,Array.from({length:12},(_,i)=>v[Math.trunc(i/12*v.length)].map(x=>x.toFixed(2)).join(' ')))};let h=model('479cd3010').j;console.log(h.meshes.at(-1).bbox)

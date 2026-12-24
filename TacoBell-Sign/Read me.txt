@@ -1,0 +1,12 @@
+Taco Bell 3D signs
+
+The revised signs are installed in levels.rpf. Keep this folder directly inside the game folder. The new wall and pole signs use the bell and lettering from Taco_Bell_2023.svg with the storefront's existing palette and casing depth. There are 16 placements, with related meshes for lighting and viewing distance. Very distant scenery baked into separate textures stays unchanged.
+
+Front.png and angle.png are studio renders of the decoded meshes. Storefront.png shows a full model extracted from the test archive with simplified lighting. Taco-Bell-Sign.glb contains one high-detail sign for viewing or editing in a 3D application. The previews and the GLB use approximate materials.
+
+To reverse this change, close VODKA and ViceLine Studio and run Restore.cmd. To reapply it, run Install.cmd. Both shortcuts verify the archive before changing it. Leave Original, Model, Sign.ps1 and Ranges.json together. Original holds the exact pre-revision data, including earlier window edits. A mismatch means another change touches the same regions. Keep your files if that happens.
+
+To check the sign from PowerShell in this folder, run
+.\Sign.ps1 -Action Status
+
+The checks verified all 28 changed mesh buffers, the other data in the nine affected streams, the old and new archive region checksums, and a complete restore on a separate test archive. No in-game lighting test was performed.

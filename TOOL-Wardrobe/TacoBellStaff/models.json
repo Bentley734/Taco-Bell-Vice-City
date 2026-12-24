@@ -1,0 +1,209 @@
+[
+  {
+    "delta": "taco-exterior-v1.delta",
+    "archive": "levels.rpf",
+    "size": 76155065056,
+    "entries": [
+      {
+        "offset": 28442420624,
+        "length": 816925,
+        "originalHash": "95ee7c0328b66f57a7cf167079da0221408d28ce3c917001579972991f6bef9f",
+        "installedHash": "82f5e1f7ce8b3933a66a3cae263139c147ab28f3abdddbb040fcb6790e19ab40"
+      },
+      {
+        "offset": 24410066272,
+        "length": 789417,
+        "originalHash": "5a0865c804b30c54d823d7bd20a73610cf3f0cc08a58c2f0fd8f9954bab36e35",
+        "installedHash": "88ab84d53081979f6e2e3ace5ee021d310f1e7b51ceae4e9aec914b7832698c1"
+      },
+      {
+        "offset": 19223432992,
+        "length": 764422,
+        "originalHash": "a4f10932cdd48cd2539619d80fd3c8b3bd5f868dfd7912e85ec95c58b072adc2",
+        "installedHash": "5d1c3b9e42193bdd546074c7a60c9e636f10678c8a58fc938ab2ff1809a6486d"
+      },
+      {
+        "offset": 21197779024,
+        "length": 731176,
+        "originalHash": "2fdf7353db7aadd8b6974596ee58c1e70091c08b4f4ecab11b4e4d5c5d121a23",
+        "installedHash": "26f58df49b21bb683776732e42826fd44b59bdbf57be73d47ad950c3b065b230"
+      },
+      {
+        "offset": 28916413440,
+        "length": 3555643,
+        "originalHash": "1ed89759715adbc1c470c51a5c7ab358f0eccf31f7761b46f88ad63e527aab99",
+        "installedHash": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129"
+      },
+      {
+        "offset": 28919969088,
+        "length": 3473,
+        "originalHash": "395dfe34680022ef5f0c8ae419fbb7c492db483339edaca83ea005c936ccf4e9",
+        "installedHash": "e4959a0233478b2baaa20666cf672fb25838d356773105f5508643d2262c1afd"
+      },
+      {
+        "offset": 24464393888,
+        "length": 1029508,
+        "originalHash": "191ec2c8b35097b8563d816b88160a042925359c84c286a6237099dfbb9b06aa",
+        "installedHash": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7"
+      },
+      {
+        "offset": 24465423408,
+        "length": 16706,
+        "originalHash": "0322affa03b3dd438de000c04d20d5fd8f56972cf15d99b748d9ccd6510a5d42",
+        "installedHash": "1ffc014ce37ef38e907e90c9dc6d03ebffba2aff1dfbdb72de427c1e18463acf"
+      },
+      {
+        "offset": 19802482304,
+        "length": 334342,
+        "originalHash": "f2c7944c9bac6a660af9fa5ae2242994e9ca1a95ad3f70ed791f772ab99159c0",
+        "installedHash": "e917e8e02577fd038f85d3bea785e2cfb268c9fb00d57bf84955f9e88ab241f6"
+      },
+      {
+        "offset": 19802816656,
+        "length": 12585,
+        "originalHash": "e54d791c56cf92b362be66acd9bfd55879b602a7d821d6fc2636a7c99feddc31",
+        "installedHash": "7623b86bfbf4f45f2404102c3250d0f285ecbf722c47d3b3f0351d520e8a0643"
+      },
+      {
+        "offset": 21287693632,
+        "length": 1008270,
+        "originalHash": "fa43955b59c13095a1e5faa04b98b693a24567cc99ac0d694152fc69110a26c4",
+        "installedHash": "37b791c1d4d00afaa8f84c16748754914648e717e7e6491489f6ad6e53df56a2"
+      },
+      {
+        "offset": 21288701904,
+        "length": 570,
+        "originalHash": "4780e2cf5a51a6722c4866c310e9e5b1973e15e8435343b71f8ee0308edd2223",
+        "installedHash": "28283166cb389490ef3c730fe4a31f0aec21973fa1e6a55805a7fe3d8b7db948"
+      },
+      {
+        "offset": 21297345264,
+        "length": 1650888,
+        "originalHash": "0f03454b854df1377f4b95693422739e705f82b342768016223f2430a2226c3a",
+        "installedHash": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d"
+      },
+      {
+        "offset": 21298996160,
+        "length": 17741,
+        "originalHash": "290a252176db5f3d570cd5bdb9361eb6a40d3394080a7989b94d62da9b067f4b",
+        "installedHash": "948beb87be5dca392881855096a9cb56fa8485b3eea52d1997151fe40ee32025"
+      }
+    ],
+    "sha": "73BDDE15F7CB632025FEFFF14E8E263C8E08015E8EED491EABB5B7258184296D"
+  },
+  {
+    "delta": "taco-interior-v1.delta",
+    "archive": "levels.rpf",
+    "size": 76155065056,
+    "entries": [
+      {
+        "offset": 4303839248,
+        "length": 9589,
+        "originalHash": "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+        "installedHash": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1"
+      },
+      {
+        "offset": 4303853616,
+        "length": 197808,
+        "originalHash": "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+        "installedHash": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7"
+      },
+      {
+        "offset": 4304051424,
+        "length": 14466,
+        "originalHash": "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+        "installedHash": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a"
+      },
+      {
+        "offset": 4304537424,
+        "length": 14032,
+        "originalHash": "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+        "installedHash": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f"
+      },
+      {
+        "offset": 4304578688,
+        "length": 6422,
+        "originalHash": "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+        "installedHash": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680"
+      }
+    ],
+    "sha": "77B9C1FF4F023D6C461E6A543741FFB2AA90FCFFA155B9D00BF2DFE200E271FF"
+  },
+  {
+    "delta": "taco-uniform-v1.delta",
+    "archive": "packs.rpf",
+    "size": 4798213264,
+    "entries": [
+      {
+        "offset": 113127440,
+        "length": 15592,
+        "originalHash": "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+        "installedHash": "b4b0ca26fc63fc377a5bbd7ea78b79b73a33583a1dd5f2f8f6e81a4286f2a931"
+      },
+      {
+        "offset": 134548736,
+        "length": 32828,
+        "originalHash": "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+        "installedHash": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33"
+      },
+      {
+        "file": "Male.zlib",
+        "offset": 134533136,
+        "length": 15596,
+        "originalHash": "cc660feb31e93128b3e01cf1383dc6466a5635144d701274d8feff0123ef1b90",
+        "installedHash": "5c088f6fd31fd1d2ab5c0e57407c80e2e23491e37fa5772319134bca44ae1b46"
+      }
+    ],
+    "sha": "9af3ad8514729f1285c61169f5023188c083f7fb283d13b1175ee93fc47931f5"
+  },
+  {
+    "delta": "taco-fountain-v1.delta",
+    "archive": "levels.rpf",
+    "size": 76155065056,
+    "entries": [
+      {
+        "offset": 67793277968,
+        "length": 1579,
+        "originalHash": "d27545c0594e5d9379bf449e85500cfc16ee6a2a8a164443f98a64e12f1146d1",
+        "installedHash": "a73dff5bd44dff01d09d65fdd5ce9cad8ee7d282b799c9221ded17460f100b26"
+      }
+    ],
+    "sha": "721BE0E520058A4F3AF989C1C2DD18E36EF5195BB44F1F5220A5A45C9FF67FA9"
+  },
+  {
+    "archive": "levels.rpf",
+    "size": 76155065056,
+    "delta": "lights.delta",
+    "entries": [
+      {
+        "file": "20054777872.z",
+        "offset": 20054777872,
+        "length": 17966,
+        "originalHash": "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+        "installedHash": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac"
+      },
+      {
+        "file": "21330591760.z",
+        "offset": 21330591760,
+        "length": 37958,
+        "originalHash": "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+        "installedHash": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027"
+      },
+      {
+        "file": "24511078416.z",
+        "offset": 24511078416,
+        "length": 10814,
+        "originalHash": "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+        "installedHash": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9"
+      },
+      {
+        "file": "29105111056.z",
+        "offset": 29105111056,
+        "length": 36064,
+        "originalHash": "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+        "installedHash": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c"
+      }
+    ],
+    "sha": "3FAAE7BB2014329407BF4EE03A66304FD3AF65064D428A72E6F63C3104C6771C"
+  }
+]

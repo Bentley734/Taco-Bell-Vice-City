@@ -1,0 +1,123 @@
+{
+  "archive": "levels.rpf",
+  "size": 76155065056,
+  "entries": [
+    {
+      "offset": 4303839248,
+      "length": 9589,
+      "name": "int_ffd_5b_branding",
+      "file": "100876010-0.z",
+      "originalHash": "6f8ffb7c2c3e82be72aae467a41957c0b220468e27b010f1a043bcef5817899e",
+      "installedHash": "4fdb4f63b80f01f88f01fd4204981ff2a2bc369f839535ff456253e3fe7f3cf1"
+    },
+    {
+      "offset": 4303853616,
+      "length": 197808,
+      "name": "int_ffd_5b_branding",
+      "file": "100876010-2.z",
+      "originalHash": "dd21e5893d84401649ba35e63781b353f0cbfa1e53be848e4ec39e2685a8e964",
+      "installedHash": "3c30daf8f09a448109a6969898cd52a05d52fda1e0c80f56c1dc73381b8850f7"
+    },
+    {
+      "offset": 4304051424,
+      "length": 14466,
+      "name": "int_ffd_5b_branding",
+      "file": "100876010-3.z",
+      "originalHash": "fbcf48258c7a603cc34320927ef86abd990b1237fae740212b377d2787e84b3c",
+      "installedHash": "41968368455f71ff1b152d32798d626855f5f8256ec194dfa072834b4eafd86a"
+    },
+    {
+      "offset": 4304537424,
+      "length": 14032,
+      "name": "int_ffd_5b_details",
+      "file": "1008eb010-2.z",
+      "originalHash": "88e31c70f11458d72452ad88864bf1cbe678d4d51cdf1b6fb87bc19c54dec48e",
+      "installedHash": "c583f518929b5ad06ab7bd000859acac80088dd0ddd25db01b6d1542b0f7eb7f"
+    },
+    {
+      "offset": 4304578688,
+      "length": 6422,
+      "name": "int_ffd_5b_shell",
+      "file": "100924010-2.z",
+      "originalHash": "b6aba656c1076f20deb4fd09cd9bd394be26c107b2e5e48582b4895e5c5fcba3",
+      "installedHash": "a90976689db2867110ca43c813eba2729ffdb5540d81f0ae2e3a325f87f67680"
+    }
+  ],
+  "models": [
+    {
+      "name": "int_ffd_5b_branding",
+      "id": "100876010",
+      "target": "Upper wall accent",
+      "palette": "f9225c2662f4b0e1",
+      "areas": [
+        "Upper window wall, -13.9057..-13.8978 1.5303..3.0493 0.7441..2.309"
+      ],
+      "changes": [
+        {
+          "slot": 12,
+          "offset": 648992,
+          "before": "ffbbff",
+          "after": "732c8c",
+          "vertices": 4
+        }
+      ],
+      "rawHash": "c6e98ef2ab55fe402c2e7c4fe1ccede656b10dd977ae03b4c2ddabf243c06d74",
+      "originalRawHash": "30d7a43baa1c82b0871a56bc6ed6a3e007c98aa6c4540e35ab622bf9988491f4"
+    },
+    {
+      "name": "int_ffd_5b_details",
+      "id": "1008eb010",
+      "target": "Window blind fabric",
+      "palette": "c42a7c8be1b1d560",
+      "areas": [
+        "-2.1304..0.0499 7.9468..7.9491 2.7251..3.3306",
+        "-4.7954..-2.6156 7.9458..7.9483 2.7251..3.3306",
+        "-10.0669..-7.8872 4.6387..4.6412 2.7241..3.3296",
+        "-12.7326..-10.5522 4.6378..4.6401 2.7241..3.3296",
+        "-13.9151..-13.9128 1.3122..3.4918 2.7251..3.3306",
+        "-13.9146..-13.9121 -1.3799..0.7999 2.7251..3.3306",
+        "-13.9131..-13.9108 -4.2965..-2.1167 2.7251..3.3306",
+        "-12.8057..-10.6256 -5.4629..-5.4604 2.7251..3.3306",
+        "-9.8833..-7.7032 -5.4614..-5.4589 2.7251..3.3306"
+      ],
+      "changes": [
+        {
+          "slot": 5,
+          "offset": 671508,
+          "before": "ad4040",
+          "after": "732c8c",
+          "vertices": 108
+        }
+      ],
+      "rawHash": "4ed2fee7675669df77d73e3e67269b2c45b31704ba6c2370f8f5133ef0493f89",
+      "originalRawHash": "207f65a2df85a6c03f9d28029757d186b7ea34fd670a3f1a52c515e5bebaa8e6"
+    },
+    {
+      "name": "int_ffd_5b_shell",
+      "id": "100924010",
+      "target": "Painted wall return",
+      "palette": "61bd3bf2b6cce7c4",
+      "areas": [
+        "3.5712..4.209 0.0922..0.7301 0..4.2286"
+      ],
+      "changes": [
+        {
+          "slot": 4,
+          "offset": 95088,
+          "before": "a52c2c",
+          "after": "732c8c",
+          "vertices": 46
+        },
+        {
+          "slot": 5,
+          "offset": 95092,
+          "before": "a52f2f",
+          "after": "732c8c",
+          "vertices": 2
+        }
+      ],
+      "rawHash": "8be21f8d89f6705ff5565bbac349d857926dbe0e99b3499db54ec944b22de2c5",
+      "originalRawHash": "7b15b9ceacdadd6f78d5cef23f6a26886fc939b989332a942c9952281b9fbc3d"
+    }
+  ]
+}

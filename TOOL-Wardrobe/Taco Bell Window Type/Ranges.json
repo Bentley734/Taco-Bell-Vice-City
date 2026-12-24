@@ -1,0 +1,48 @@
+{
+  "archive": "levels.rpf",
+  "size": 76155065056,
+  "entries": [
+    {
+      "file": "69f4c5010.z",
+      "offset": 28442420624,
+      "length": 816925,
+      "originalHash": "955a7ce98df6391e46e0e84ace640f8050c0b88e53e89faf2dfa862a40ee6183",
+      "installedHash": "6dad3a62fd86ab16b061f59a38ac44299ca862d2b09eed2d4d6462bbcba6f1f3"
+    },
+    {
+      "file": "5aef38010.z",
+      "offset": 24410066272,
+      "length": 789417,
+      "originalHash": "fa44ce59e5438161db6823b434e1dac534d21108106b96020791bb1a8211fe90",
+      "installedHash": "b1b96e4a8174180c29de25ba40183699220e67cbe777440ab2cbf07e5f60ecc5"
+    },
+    {
+      "file": "479cd3010.z",
+      "offset": 19223432992,
+      "length": 764422,
+      "originalHash": "6aecd2521d832b15ae87e89d27ab06ed2892ee5e16788454bfc3b0badb633873",
+      "installedHash": "bc9eea82b28de49cf7c3c8f0b7d475d100c1c623acbc50c7c477a286d037aca5"
+    },
+    {
+      "file": "4ef7bf010.z",
+      "offset": 21197779024,
+      "length": 731176,
+      "originalHash": "d3ac1cc9babeb7186763fd3140994ba41a3c02faa105999302e60725c398eef5",
+      "installedHash": "6df22a0341d6edfa180b11e5895b536ce2581fa7cd577bc15c1042b353695d3f"
+    },
+    {
+      "file": "49c51c010.z",
+      "offset": 19802482304,
+      "length": 334342,
+      "originalHash": "d6fa97572336055c114de440affa6d86fc18fe4a70283b9ab17a2649b2e295fd",
+      "installedHash": "91cd80586cd1aee563cafe7f3cbd2fa05f9562a7bdca91b23e7b6c64689e6a40"
+    },
+    {
+      "file": "4f4d80010.z",
+      "offset": 21287693632,
+      "length": 1008270,
+      "originalHash": "aec74ba27d285740eea2998a73f4d89d38bf0f9d354296e7cfaf8678898e4087",
+      "installedHash": "418b40fb10fc7900711240017d371d93e19205d8c8df1945b0bdf8cfebe2fe19"
+    }
+  ]
+}

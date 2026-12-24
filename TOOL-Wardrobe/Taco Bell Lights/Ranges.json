@@ -1,0 +1,34 @@
+{
+  "archive": "levels.rpf",
+  "size": 76155065056,
+  "entries": [
+    {
+      "file": "20054777872.z",
+      "offset": 20054777872,
+      "length": 17966,
+      "originalHash": "5c4ea63c30943558942d3d719e8e920d9754ddd3204468ca42fd13cf7321d62c",
+      "installedHash": "3573c4a56a93ca77f500bcfbaf5a1b9424d04af6ab7cd08859ce16ea0b0513ac"
+    },
+    {
+      "file": "21330591760.z",
+      "offset": 21330591760,
+      "length": 37958,
+      "originalHash": "6b9a4f29ecfb62cc8cb3d23085c4a9cda785aaa08e111063d47a99143d0fd96d",
+      "installedHash": "8f09349b9f9c1e78447542856e13819b1a479d4356f8a26faf68085a4a592027"
+    },
+    {
+      "file": "24511078416.z",
+      "offset": 24511078416,
+      "length": 10814,
+      "originalHash": "a3bfd5dbe0446f916565439f786e470194dc533c23c64bb9435fbee3f08bff11",
+      "installedHash": "e590e800b1c1bfdbaf67f87b60b2e9ae57a95b2f9031f0258adb3427f2633ec9"
+    },
+    {
+      "file": "29105111056.z",
+      "offset": 29105111056,
+      "length": 36064,
+      "originalHash": "5a5883d5d39a64401d7bfb68964208a81c14db60520a46cc0beebe4714d98f36",
+      "installedHash": "a93e99edb460c2cd097eec5ee64b6fbd8c9671c93932996c085e2aff61bcd29c"
+    }
+  ]
+}

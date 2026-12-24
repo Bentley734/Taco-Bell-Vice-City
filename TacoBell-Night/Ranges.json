@@ -1,0 +1,207 @@
+{
+  "archive": "levels.rpf",
+  "size": 76155065056,
+  "entries": [
+    {
+      "id": "479cd3010",
+      "file": "479cd3010-0.z",
+      "offset": 19223359504,
+      "length": 67567,
+      "originalHash": "83c2708892d9adfacc804c6a080e8be104abfedeefd059809f4ae574f65f5a02",
+      "installedHash": "730e7eba0babf3a7675b884720f9e729fb8432ad58a87642109ec5c9cc77e114",
+      "spans": [
+        {
+          "at": 380480,
+          "mesh": 33,
+          "shader": 33,
+          "parameter": "emissivemultiplier",
+          "size": 4,
+          "from": 500,
+          "to": 3.8,
+          "before": "3dfe7e7e4845c20f97da4304d488786000c9eddecd822be0e032d2fab0878f1d",
+          "after": "6ca84ed1f9c6c79ad9c9fd1e9442331e55111b1be31a00f71e6abf48451de99e"
+        }
+      ]
+    },
+    {
+      "id": "49c51c010",
+      "file": "49c51c010-0.z",
+      "offset": 19802472464,
+      "length": 9833,
+      "originalHash": "c587e65893d711ba165690186b16dcf9c9a5b5fbad7c4d14af718fc311125f3b",
+      "installedHash": "0d7d70ea54e695ebe02b4fe8ec2c1715e1eb9b8a8ef4a89db9d0a31bf9c03cb8",
+      "spans": [
+        {
+          "at": 14032,
+          "mesh": 15,
+          "shader": 2,
+          "parameter": "emissivemultiplier",
+          "size": 4,
+          "from": 500,
+          "to": 3.8,
+          "before": "3dfe7e7e4845c20f97da4304d488786000c9eddecd822be0e032d2fab0878f1d",
+          "after": "6ca84ed1f9c6c79ad9c9fd1e9442331e55111b1be31a00f71e6abf48451de99e"
+        }
+      ]
+    },
+    {
+      "id": "4ef7bf010",
+      "file": "4ef7bf010-0.z",
+      "offset": 21197746192,
+      "length": 24738,
+      "originalHash": "f061250f6bfa15cc6705283af343e080516694ac452317e59fd72959d3c6fc3d",
+      "installedHash": "39e5828a3b2b3217b781199a2374ce5c5e31ce4e40577b5cbeaf614d5af718dc",
+      "spans": [
+        {
+          "at": 82208,
+          "mesh": 31,
+          "shader": 31,
+          "parameter": "emissivemultiplier",
+          "size": 4,
+          "from": 500,
+          "to": 3.8,
+          "before": "3dfe7e7e4845c20f97da4304d488786000c9eddecd822be0e032d2fab0878f1d",
+          "after": "6ca84ed1f9c6c79ad9c9fd1e9442331e55111b1be31a00f71e6abf48451de99e"
+        },
+        {
+          "at": 113224,
+          "mesh": 45,
+          "shader": 45,
+          "parameter": "intensity",
+          "size": 4,
+          "from": 2,
+          "to": 0.5,
+          "before": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d",
+          "after": "d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57"
+        }
+      ]
+    },
+    {
+      "id": "4f4d80010",
+      "file": "4f4d80010-0.z",
+      "offset": 21287665680,
+      "length": 20021,
+      "originalHash": "8b7797a1d4272cdbd9bc11a25cccf34ce6d5b9508603fa814de4bf626c84c537",
+      "installedHash": "abb7c0f97714321eacdb7ce90102e3d0d627588ebbd8851120ba84c0d69cba2d",
+      "spans": [
+        {
+          "at": 41152,
+          "mesh": 28,
+          "shader": 4,
+          "parameter": "emissivemultiplier",
+          "size": 4,
+          "from": 500,
+          "to": 3.8,
+          "before": "3dfe7e7e4845c20f97da4304d488786000c9eddecd822be0e032d2fab0878f1d",
+          "after": "6ca84ed1f9c6c79ad9c9fd1e9442331e55111b1be31a00f71e6abf48451de99e"
+        }
+      ]
+    },
+    {
+      "id": "4f56ae010",
+      "file": "4f56ae010-0.z",
+      "offset": 21297291280,
+      "length": 44345,
+      "originalHash": "b528608b027b2738bbc97364376945c4d3cc843616d2997c7d05fcd4e011a21c",
+      "installedHash": "688cc2a99e70cf9dbb06b2469b902c11a667b3e6662188f76978f201bb47feae",
+      "spans": [
+        {
+          "at": 112080,
+          "mesh": 34,
+          "shader": 8,
+          "parameter": "emissivemultiplier",
+          "size": 4,
+          "from": 500,
+          "to": 3.8,
+          "before": "3dfe7e7e4845c20f97da4304d488786000c9eddecd822be0e032d2fab0878f1d",
+          "after": "6ca84ed1f9c6c79ad9c9fd1e9442331e55111b1be31a00f71e6abf48451de99e"
+        }
+      ]
+    },
+    {
+      "id": "5aef38010",
+      "file": "5aef38010-0.z",
+      "offset": 24410030096,
+      "length": 26628,
+      "originalHash": "ffd594df1ba9970ea39728bb06dd01816500adef9379da680b70bd070c7aa127",
+      "installedHash": "b5b363cb2bb3f1a1c4cfb6e90e740f9a1559f599068a196fcd73a9c0072db5f4",
+      "spans": [
+        {
+          "at": 96448,
+          "mesh": 2,
+          "shader": 2,
+          "parameter": "emissivemultiplier",
+          "size": 4,
+          "from": 500,
+          "to": 3.8,
+          "before": "3dfe7e7e4845c20f97da4304d488786000c9eddecd822be0e032d2fab0878f1d",
+          "after": "6ca84ed1f9c6c79ad9c9fd1e9442331e55111b1be31a00f71e6abf48451de99e"
+        }
+      ]
+    },
+    {
+      "id": "69f4c5010",
+      "file": "69f4c5010-0.z",
+      "offset": 28442382352,
+      "length": 34520,
+      "originalHash": "9c9acd181d12a0822a806a1662230ec2900cf95f7e8c8b43256381515cc93f38",
+      "installedHash": "fc9256141ea925b6549f1b60ac7d5aced971dc9ba205c9e9e3f3564d394ea11f",
+      "spans": [
+        {
+          "at": 137608,
+          "mesh": 54,
+          "shader": 54,
+          "parameter": "intensity",
+          "size": 4,
+          "from": 5,
+          "to": 1,
+          "before": "fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d",
+          "after": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+        },
+        {
+          "at": 137720,
+          "mesh": 55,
+          "shader": 55,
+          "parameter": "intensity",
+          "size": 4,
+          "from": 5,
+          "to": 1.5,
+          "before": "fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d",
+          "after": "c0e336a5f371ef22cd534e094269f2c1a9635cd080b71ffa671086832d3b60b7"
+        }
+      ]
+    },
+    {
+      "id": "6bb8cd010",
+      "file": "6bb8cd010-0.z",
+      "offset": 28916371472,
+      "length": 39166,
+      "originalHash": "15c6f993d8e08d402007d0263951e7ee293ad346f5e8e29c4c87f7f923406e44",
+      "installedHash": "1e93f8f90df0fe6384b6a0621ef5e9ca9f8b561caa2a9b9d5f1640981f0d4daf",
+      "spans": [
+        {
+          "at": 153352,
+          "mesh": 89,
+          "shader": 7,
+          "parameter": "intensity",
+          "size": 4,
+          "from": 5,
+          "to": 1,
+          "before": "fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d",
+          "after": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+        },
+        {
+          "at": 153464,
+          "mesh": 90,
+          "shader": 8,
+          "parameter": "intensity",
+          "size": 4,
+          "from": 5,
+          "to": 1.5,
+          "before": "fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d",
+          "after": "c0e336a5f371ef22cd534e094269f2c1a9635cd080b71ffa671086832d3b60b7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "archive": "packs.rpf",
+  "size": 4798213264,
+  "entries": [
+    {
+      "file": "Female.zlib",
+      "offset": 113127440,
+      "length": 15592,
+      "originalHash": "dd7ae77ee443b8507a416f4498a7b500a7b6673024dfb1482198981d7bffc926",
+      "installedHash": "d905194688e24d2e3d59a8fc6b9f12aa56e669f19929390c79a6eea5037d49a1",
+      "resource": "packs.rpf@6be3010",
+      "outfit": "5983a664",
+      "red": "b781bac5",
+      "black": "36912ed0",
+      "rawOffset": 129656
+    },
+    {
+      "file": "Male.zlib",
+      "offset": 134548736,
+      "length": 32828,
+      "originalHash": "14f816ed89705dcb5bf28b60a3d9dd003c67356b5a110798844d8ac7b04d99c8",
+      "installedHash": "65d8eaa410e1e580a29742651e60409b6ba7fc16f934334ac78a1f0dc986fd33",
+      "resource": "packs.rpf@804d010",
+      "outfit": "66531fbb",
+      "red": "786572f9",
+      "black": "4f30a9dc",
+      "rawOffset": 135648
+    }
+  ]
+}

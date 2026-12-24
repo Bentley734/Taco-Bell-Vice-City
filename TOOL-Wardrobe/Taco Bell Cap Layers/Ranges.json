@@ -1,0 +1,20 @@
+{
+  "archive": "packs.rpf",
+  "size": 4798213264,
+  "entries": [
+    {
+      "file": "Female.zlib",
+      "offset": 113127440,
+      "length": 15592,
+      "originalHash": "b4b0ca26fc63fc377a5bbd7ea78b79b73a33583a1dd5f2f8f6e81a4286f2a931",
+      "installedHash": "b865042e8352f5545cf29d010ba036cc8e577394e7856845f95e66bc8c1ed096"
+    },
+    {
+      "file": "Male.zlib",
+      "offset": 134533136,
+      "length": 15596,
+      "originalHash": "5c088f6fd31fd1d2ab5c0e57407c80e2e23491e37fa5772319134bca44ae1b46",
+      "installedHash": "388787c629e4fc11e78228bc757ad6d877c3c68197bb688fc05997e5cbbc77c0"
+    }
+  ]
+}

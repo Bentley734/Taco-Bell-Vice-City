@@ -30,6 +30,10 @@ Close the game and editors. Open the same installer, select the same game folder
 
 Uninstall restores the original Taco Bomb assets, including any recognized Taco Bell changes from earlier versions. If the installer reports a backup mismatch, keep the backup folder intact and [open an issue](https://github.com/Bentley734/Taco-Bell-Vice-City/issues) with the exact error and game build. Remove personal paths from screenshots.
 
+## Source and rebuild
+
+See [BUILD.md](BUILD.md) to rebuild the installer from source using the verified 2.0 release resources. The repository includes the authoring scripts, manifests and offline checks. Keep private artwork, editor history and uninstall backups separately.
+
 ## Notes
 
 - The game reuses some assets. The fountain can also appear at 24/7 stores, and other characters can wear the updated caps.

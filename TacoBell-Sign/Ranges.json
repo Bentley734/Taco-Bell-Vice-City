@@ -1,0 +1,380 @@
+{
+  "archive": "levels.rpf",
+  "size": 76155065056,
+  "entries": [
+    {
+      "id": "69f4c5010",
+      "offset": 28442420624,
+      "length": 816925,
+      "file": "69f4c5010-2.z",
+      "spans": [
+        {
+          "at": 0,
+          "size": 425216,
+          "before": "86561d6243eb9c386f9aab78d99b26e3ab0723f97f4aef0888faecd7986b8564",
+          "after": "205215f99f9cbedb2a5adf1bf8a82f3de98a4c547704d406dfac263b13d2cd82"
+        },
+        {
+          "at": 797456,
+          "size": 75360,
+          "before": "301eeab72a9579dfaa33d63a4bf8aa683e4b90ae342148f08003123c9ecad7cd",
+          "after": "938e88115c0d1b75ae41db181e0c2e7b06d766e1db17a54ddb262a2c9fb61f31"
+        },
+        {
+          "at": 1483440,
+          "size": 29600,
+          "before": "f8c60181b4c28db423b863f7ad17fc9a87a0a82d2f6a62e5a9f0923bd3a3aea9",
+          "after": "fe0723d22504356e5fd5e986ef9c3599e494885026fdca95200ea1088644a2cd"
+        },
+        {
+          "at": 1565312,
+          "size": 22976,
+          "before": "088fa85183d813b3b926718a3317a297f3f2ec9beecdb83065f516b8f9a2ce8b",
+          "after": "d9acdfc07bf1f4aa41fa03a4879d9989dce20d2f92e712ffa2b87f8f63727398"
+        },
+        {
+          "at": 1881840,
+          "size": 7584,
+          "before": "2607c029268213d85970769d379b10635b8dda45c7ae60ff543e3c7ff8417bb6",
+          "after": "42a059fe3d0a9cc10b081d96929ca5af8fc9a6e2ed1c3cf0073d521e8ddb0738"
+        },
+        {
+          "at": 1942880,
+          "size": 5872,
+          "before": "158df40d10405258d1246cd9c5efafd34ca7b8b0213acb84524e1fdb9ced4d95",
+          "after": "24c1d33437bdcb7dc4d30c6918f559766e447fe736a70a219f68e114bef9875e"
+        }
+      ],
+      "originalHash": "6dad3a62fd86ab16b061f59a38ac44299ca862d2b09eed2d4d6462bbcba6f1f3",
+      "installedHash": "5d2abdf29c5a2972728ee69e6d3ff48dd40a34b9f4db5c32ab33bbebdaa0c741",
+      "meshes": [
+        {
+          "index": 16,
+          "v": 7692,
+          "t": 7180,
+          "mode": "hd",
+          "part": "both"
+        },
+        {
+          "index": 54,
+          "v": 1064,
+          "t": 1032,
+          "mode": "illuminated",
+          "part": "logo"
+        },
+        {
+          "index": 55,
+          "v": 868,
+          "t": 836,
+          "mode": "illuminated",
+          "part": "type"
+        }
+      ]
+    },
+    {
+      "id": "5aef38010",
+      "offset": 24410066272,
+      "length": 789417,
+      "file": "5aef38010-2.z",
+      "spans": [
+        {
+          "at": 0,
+          "size": 561872,
+          "before": "90f8009b55e1850b563554608fd942dbe5887183dce1131f16d681c887a97758",
+          "after": "4066d66cd6fd24b804395d24ae479f7038cdb75b8d2ced1086b4a7435f546da4"
+        },
+        {
+          "at": 867328,
+          "size": 99312,
+          "before": "7a3994233068aca493038056503b71c4e24b8632eea8d2dc04cbd208bd5df64c",
+          "after": "952300e1a07659276d97c75a5a0ea6b4255356f4048879ef3faa74d14039834a"
+        }
+      ],
+      "originalHash": "b1b96e4a8174180c29de25ba40183699220e67cbe777440ab2cbf07e5f60ecc5",
+      "installedHash": "372b75e1dc782044f8a1ea76fbe9a1767f6eaa978ff5ab07e85fec55e81e0054",
+      "meshes": [
+        {
+          "index": 2,
+          "v": 7852,
+          "t": 7340,
+          "mode": "hd",
+          "part": "both"
+        }
+      ]
+    },
+    {
+      "id": "479cd3010",
+      "offset": 19223432992,
+      "length": 764422,
+      "file": "479cd3010-2.z",
+      "spans": [
+        {
+          "at": 0,
+          "size": 566336,
+          "before": "cef1a3816aa0ad2bcc755eccb05a069da4c003c7932e146fef4520efe3f79781",
+          "after": "b4f655f757702cf1e2914fbdbcc9163fd9ad29782e6d6f2a02d17d9abd181ded"
+        },
+        {
+          "at": 871312,
+          "size": 100224,
+          "before": "9300c0d91eac94d6f8e8574f140811185df7a9408abe9be283fcd0e9e84cf9fe",
+          "after": "74bceb16439539522bf8ffd21b47fbc939af9f7c68ecc73c825f6b916b7f5cfd"
+        }
+      ],
+      "originalHash": "bc9eea82b28de49cf7c3c8f0b7d475d100c1c623acbc50c7c477a286d037aca5",
+      "installedHash": "e9aaec81788da250f13e0dd2ae42e7edb24960cf15b518c140e76b1a2d732532",
+      "meshes": [
+        {
+          "index": 33,
+          "v": 7852,
+          "t": 7340,
+          "mode": "hd",
+          "part": "both"
+        }
+      ]
+    },
+    {
+      "id": "4ef7bf010",
+      "offset": 21197779024,
+      "length": 731176,
+      "file": "4ef7bf010-2.z",
+      "spans": [
+        {
+          "at": 0,
+          "size": 486704,
+          "before": "311af3b71bc8461219669c68cf8d8d1d315af9b9a19bcaa9e0f5e4ba6ac3c5a8",
+          "after": "a69f13e21511ba7e65d7f36ca8b5deb355926b9bf5b4422f6758c76b052bf343"
+        },
+        {
+          "at": 876672,
+          "size": 77904,
+          "before": "828baf62f3179d5fc23444aaaad633ee97ebbddddb9ffe97ce3871526519762f",
+          "after": "a8ab65fc0f93dcc62cf286ba1d436cd4911f241816d56be88f9b5644fd76bd13"
+        },
+        {
+          "at": 1551504,
+          "size": 11432,
+          "before": "1c25ec0bad70d64d6a899f68ae068e72c123b45a5c073c2eb80c444ba7ef1d33",
+          "after": "bc6a26f0533c7df9058163f0279f17d89d11285b9dd4bea2b15d8f0ec0262ea4"
+        },
+        {
+          "at": 1661120,
+          "size": 3952,
+          "before": "0a76e72acfc373246e84632a9d1606f3ba7d1ae5eedc89ccc279ba0b8307a29d",
+          "after": "170cab1aabbd3671c71594f5a204070810f9f37c32732a2e57b7b9e72f48d633"
+        }
+      ],
+      "originalHash": "6df22a0341d6edfa180b11e5895b536ce2581fa7cd577bc15c1042b353695d3f",
+      "installedHash": "0190248c91ccb9c3492ea9e22f02203dc77951b9bcc5085637d0347453fe03f1",
+      "meshes": [
+        {
+          "index": 31,
+          "v": 7692,
+          "t": 7180,
+          "mode": "hd",
+          "part": "both"
+        },
+        {
+          "index": 45,
+          "v": 351,
+          "t": 343,
+          "mode": "illuminated",
+          "part": "type"
+        }
+      ]
+    },
+    {
+      "id": "6bb8cd010",
+      "offset": 28916413440,
+      "length": 3555643,
+      "file": "6bb8cd010-2.z",
+      "spans": [
+        {
+          "at": 5594896,
+          "size": 144832,
+          "before": "0b8ce1b921cfdeb021456ff1dff871a8956407914e6c021a1db5ca7b7aaa5af5",
+          "after": "9e4c12b5dbecf1a60561624b7da8a1443351e68435e630767f35b466406d9b30"
+        },
+        {
+          "at": 8221072,
+          "size": 29600,
+          "before": "2599e01d86116de54aa01633b1a4511821dc53090532534e0f9c00bca0a591d9",
+          "after": "1342b6e1214e7bc5dfd9c7e4629b5ddb8489aa2420405c507bfecf5a04424e3a"
+        },
+        {
+          "at": 8359456,
+          "size": 25296,
+          "before": "aa58ca70667f8b7cff244ccf892c4edf34ce564fa3294e35a149088a74262915",
+          "after": "3dadc1ba55a81282b1b621664067716529d4a350d195c40eeb725b700bcaec2c"
+        },
+        {
+          "at": 8408640,
+          "size": 22976,
+          "before": "23eefeb9426624a866af892f59e230a2fde2ce1c0fc538ec31f72fa552771d66",
+          "after": "ffd46fcdf0ba1330760d7b673a11289896195d49ae9653267412fa8481bc2355"
+        },
+        {
+          "at": 8740608,
+          "size": 7584,
+          "before": "b7079f42e4c9d4640d4bb6f3d0fa4ec293c3e465b52600658e9bb6de5c90729a",
+          "after": "6faea3f3c1596ea0c37355f80cd602cdfddeb0932b7862f8ad8ac7b0976d1cbc"
+        },
+        {
+          "at": 8796640,
+          "size": 5872,
+          "before": "563b1326e1a183ccd491791519604423a59661ccd7ca55a3fc8fd32e154e566a",
+          "after": "4a7a1bcdf9e534a82ca0213c8fbceed91072a06f4bdd21fcbf692dda087d17a3"
+        }
+      ],
+      "originalHash": "4df33f35dfd9abb6f67019313c4bc2d330e3566893cf757b64a5fd9cfe4cf129",
+      "installedHash": "42583bade7ba0379e1da8e016e323d714412240d497aaa56156aea6c0c83f52e",
+      "meshes": [
+        {
+          "index": 83,
+          "v": 3872,
+          "t": 3360,
+          "mode": "mid",
+          "part": "both"
+        },
+        {
+          "index": 89,
+          "v": 1052,
+          "t": 1020,
+          "mode": "illuminated",
+          "part": "logo"
+        },
+        {
+          "index": 90,
+          "v": 708,
+          "t": 676,
+          "mode": "illuminated",
+          "part": "type"
+        }
+      ]
+    },
+    {
+      "id": "5b2305010",
+      "offset": 24464393888,
+      "length": 1029508,
+      "file": "5b2305010-2.z",
+      "spans": [
+        {
+          "at": 2160976,
+          "size": 40480,
+          "before": "c662200b4428a703a7c9bd65eaf4a7cc2fadc0127e58f5da789020bbf21784b9",
+          "after": "3abcc5ccabc4793cb8026cce323b881b72422c04352ea668ef0a69ea19cc6710"
+        },
+        {
+          "at": 2628704,
+          "size": 7520,
+          "before": "89ad2eb17130a75465806aa58d4c7f5773dd913bfd22b36d2660a1e09b2fd292",
+          "after": "11a85bcbcfad23968c81f3c7ace60d823e332a5050ec93b57068a62ef1fdde00"
+        }
+      ],
+      "originalHash": "7a45bd3b65ad8ab96be024da84e368c9fca00a279b9b5fed72ef3b3899b47af7",
+      "installedHash": "2d5645a8d07fe9b130d6b5d415be9942661c66eaf572e0f7c706ad2fcbdd911c",
+      "meshes": [
+        {
+          "index": 38,
+          "v": 1176,
+          "t": 1112,
+          "mode": "flat",
+          "part": "both"
+        }
+      ]
+    },
+    {
+      "id": "49c51c010",
+      "offset": 19802482304,
+      "length": 334342,
+      "file": "49c51c010-1.z",
+      "spans": [
+        {
+          "at": 263696,
+          "size": 143876,
+          "before": "a56a9dfbec11aad0bbe85a122f44a226a0fca4b02757f17e93d4f46250e943d6",
+          "after": "6761efdd89870d3b83b4c0d39e18b1b3871a2f3a5bf0dc3197e24f7cd2a0d063"
+        },
+        {
+          "at": 688016,
+          "size": 22224,
+          "before": "8efa6efc0c2eb34c30e533b93fcdec0654375b021e4a033fafaf59e0f7f59e05",
+          "after": "95185324cb349b2a9050cc426822b4bd27d0a1045c446079c70a5009cd02770c"
+        }
+      ],
+      "originalHash": "91cd80586cd1aee563cafe7f3cbd2fa05f9562a7bdca91b23e7b6c64689e6a40",
+      "installedHash": "1bda0a0fa46e63e898ba4b32bb0032d1e157c9c2e4e6b2b40879777802c4122a",
+      "meshes": [
+        {
+          "index": 15,
+          "v": 3508,
+          "t": 2972,
+          "mode": "mid",
+          "part": "both"
+        }
+      ]
+    },
+    {
+      "id": "4f4d80010",
+      "offset": 21287693632,
+      "length": 1008270,
+      "file": "4f4d80010-2.z",
+      "spans": [
+        {
+          "at": 1187328,
+          "size": 67692,
+          "before": "b5ed7b741c53103910e5e378fba5acefd01ddafa79301104eaa4f645f3331d17",
+          "after": "8c2cb8ca5f45bb5baadca3251a05796c1e4a35bafef917c64ed446337b4f5647"
+        },
+        {
+          "at": 1944176,
+          "size": 15936,
+          "before": "2189aafb1afc8553c90501a7daa6672efcc32c36a904bca18c31602908405afd",
+          "after": "d5a3f96ba76e550fba11d9ddcc3d9fc4e9b60aa82a0ebfa2dfce41ee51a773e7"
+        }
+      ],
+      "originalHash": "418b40fb10fc7900711240017d371d93e19205d8c8df1945b0bdf8cfebe2fe19",
+      "installedHash": "d6c9d7ba77c03005768a91cf29dd1b38770091e532f2aca9b3e55fd4b3fcc8f9",
+      "meshes": [
+        {
+          "index": 28,
+          "v": 2160,
+          "t": 2096,
+          "mode": "flat",
+          "part": "both"
+        }
+      ]
+    },
+    {
+      "id": "4f56ae010",
+      "offset": 21297345264,
+      "length": 1650888,
+      "file": "4f56ae010-2.z",
+      "spans": [
+        {
+          "at": 3003168,
+          "size": 67692,
+          "before": "8d3ec181334eb683529d46872a8aba43f1deaadccc6693a17a219c241195084b",
+          "after": "d4d500591c36ad5f43b8504de8d1fd77c2cbfc0070e72d8b5ed6814bc925d39c"
+        },
+        {
+          "at": 3947760,
+          "size": 15936,
+          "before": "85b771ea27682de23184567733d0fdfd0f5503ed6c31f7ad43407e235080e428",
+          "after": "c15a9d3870e0db74b0b61ce78927bc80ef5761ae6dd3b77d761a85d03ba41ff2"
+        }
+      ],
+      "originalHash": "5bc4f2fff6c16e9532aa3f6af85aec4d66ac223d52493612b03c661f1439f15d",
+      "installedHash": "da95fe453b9347ddab52bedb4f9abee2a447729b219e08b03c2dd7d9b33cb432",
+      "meshes": [
+        {
+          "index": 34,
+          "v": 2064,
+          "t": 2000,
+          "mode": "flat",
+          "part": "both"
+        }
+      ]
+    }
+  ]
+}
